@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#6f2948">
+<title>Career Bloom — My Job Hunting Space</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+:root{--wine:#702b49;--wine2:#8d4562;--rose:#f6e8ed;--blush:#fff7f9;--cream:#fffdfb;--ink:#382631;--muted:#8e7c85;--line:#f0dfe6;--green:#477a62;--gold:#b98242;--shadow:0 12px 35px rgba(92,38,61,.08)}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#fff8fa,#fbf3f5 55%,#fffaf6);color:var(--ink);font-family:'DM Sans',sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:245px 1fr;min-height:100vh}
+aside{background:#fffdfd;border-right:1px solid var(--line);padding:28px 18px;position:sticky;top:0;height:100vh}
+.brand{display:flex;align-items:center;gap:11px;padding:2px 10px 28px}.logo{width:42px;height:42px;border-radius:15px;background:var(--wine);color:white;display:grid;place-items:center;font-size:21px;box-shadow:0 7px 18px #702b4933}.brand strong{font-family:'Playfair Display';font-size:20px;color:var(--wine)}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.4px;margin-top:2px}
+.navlabel{font-size:10px;color:#ad9ba3;letter-spacing:1.6px;font-weight:700;padding:14px 12px 8px}.nav{display:flex;align-items:center;gap:12px;width:100%;border:0;background:transparent;color:#806d76;padding:12px;border-radius:13px;text-align:left;margin:3px 0;font-weight:600}.nav:hover,.nav.active{background:var(--rose);color:var(--wine)}.nav span{font-size:17px;width:21px;text-align:center}.side-note{position:absolute;bottom:22px;left:18px;right:18px;background:#fbf0f3;border-radius:17px;padding:15px;font-size:12px;color:#80616f;line-height:1.6}
+main{padding:30px clamp(18px,4vw,52px);max-width:1500px;width:100%;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:24px}.eyebrow{color:var(--wine2);font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}.hello{font:700 clamp(25px,3vw,34px) 'Playfair Display';margin:5px 0}.sub{color:var(--muted);font-size:13px}.datepill{background:white;border:1px solid var(--line);border-radius:30px;padding:10px 15px;color:var(--wine);font-size:12px;font-weight:700;white-space:nowrap}
+.page{display:none}.page.active{display:block}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}.stat,.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow)}.stat .slabel{color:var(--muted);font-size:12px}.stat strong{display:block;font:700 30px 'Playfair Display';color:var(--wine);margin:8px 0 2px}.stat small{font-size:11px;color:#a58e98}.stat .emoji{float:right;font-size:21px;background:var(--blush);padding:8px;border-radius:12px}
+.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:24px 0 13px}.sectionhead h2{font:700 20px 'Playfair Display';margin:0}.muted{color:var(--muted);font-size:12px}.btn{border:0;background:var(--wine);color:#fff;border-radius:12px;padding:10px 15px;font-weight:700;font-size:12px;box-shadow:0 6px 15px #702b4926}.btn:hover{background:#592039}.btn.soft{background:var(--rose);color:var(--wine);box-shadow:none}.btn.ghost{background:white;color:var(--wine);border:1px solid var(--line);box-shadow:none}.grid2{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}.job{padding:14px 0;border-bottom:1px solid #f4e9ed;display:flex;justify-content:space-between;gap:15px}.job:last-child{border:0}.job h3{font-size:14px;margin:0 0 5px}.job p{font-size:11px;color:var(--muted);margin:0;line-height:1.6}.tag{display:inline-block;background:#f9edf1;color:var(--wine);border-radius:20px;padding:5px 9px;font-size:10px;font-weight:700}.tag.green{background:#edf6f0;color:var(--green)}.tag.gold{background:#fff4e5;color:#9b6b2d}.jobactions{display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:flex-end}.mini{border:1px solid var(--line);background:#fff;border-radius:9px;padding:7px 9px;color:var(--wine);font-size:11px;font-weight:700}.progress{height:8px;background:#f6eaf0;border-radius:20px;overflow:hidden;margin:10px 0}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--wine),#c27c98);border-radius:20px}.quick{display:grid;gap:10px}.quick button{border:1px solid var(--line);background:#fffafa;padding:13px;border-radius:13px;text-align:left;color:var(--wine);font-weight:700}.quick small{display:block;color:var(--muted);font-weight:400;margin-top:4px}
+.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}.field{border:1px solid var(--line);background:white;border-radius:11px;padding:10px 12px;color:var(--ink);min-width:0}.toolbar .field{flex:1;min-width:150px}.tablewrap{overflow:auto;background:white;border:1px solid var(--line);border-radius:17px}.table{width:100%;border-collapse:collapse;min-width:700px}.table th,.table td{padding:13px 14px;text-align:left;border-bottom:1px solid #f5eaf0;font-size:12px}.table th{color:#967f89;background:#fff9fb;font-size:10px;letter-spacing:1px;text-transform:uppercase}.table tr:last-child td{border:0}.status{border:0;border-radius:20px;padding:6px 9px;font-size:10px;font-weight:700;background:#f7edf1;color:var(--wine)}
+.empty{text-align:center;padding:35px 15px;color:var(--muted);font-size:13px}.empty b{display:block;color:var(--wine);font:700 18px 'Playfair Display';margin-bottom:7px}
+form.modalform{display:grid;grid-template-columns:1fr 1fr;gap:12px}.modalform label{font-size:11px;color:var(--muted);display:grid;gap:6px}.modalform .wide{grid-column:1/-1}.modalform input,.modalform select,.modalform textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff;color:var(--ink)}.modalform textarea{min-height:70px;resize:vertical}
+.overlay{display:none;position:fixed;inset:0;background:#32192377;z-index:10;align-items:center;justify-content:center;padding:15px}.overlay.show{display:flex}.modal{background:#fffafb;border-radius:22px;padding:22px;width:min(560px,100%);max-height:90vh;overflow:auto;box-shadow:0 20px 60px #32192333}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.modalhead h2{font:700 22px 'Playfair Display';margin:0;color:var(--wine)}.x{border:0;background:var(--rose);border-radius:50%;width:30px;height:30px;color:var(--wine)}
+.notice{background:#fff7eb;border:1px solid #f4e4c9;color:#80623c;padding:13px 15px;border-radius:13px;font-size:11px;line-height:1.6;margin:12px 0}.settingsgrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.settingsgrid .panel h3{margin:0 0 8px;font:700 17px 'Playfair Display'}.settingsgrid p{font-size:12px;color:var(--muted);line-height:1.6}.link{color:var(--wine);font-weight:700;text-decoration:none}.link:hover{text-decoration:underline}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{height:auto;position:relative;padding:12px 14px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:3px 5px 10px}.navlabel,.side-note{display:none}.navs{display:flex;overflow:auto;gap:4px}.nav{white-space:nowrap;width:auto;padding:9px 11px}.nav span{width:auto}main{padding:22px 16px}.cards{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}}
+@media(max-width:560px){.top{align-items:flex-start}.datepill{font-size:10px;padding:8px}.cards{gap:9px}.stat{padding:14px}.stat strong{font-size:25px}.settingsgrid{grid-template-columns:1fr}.modalform{grid-template-columns:1fr}.modalform .wide{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside>
+  <div class="brand"><div class="logo">✿</div><div><strong>Career Bloom</strong><small>MY LITTLE CAREER SPACE</small></div></div>
+  <div class="navlabel">WORKSPACE</div>
+  <div class="navs">
+    <button class="nav active" data-page="home"><span>⌂</span> Overview</button>
+    <button class="nav" data-page="jobs"><span>♡</span> New Opportunities</button>
+    <button class="nav" data-page="tracker"><span>✓</span> My Applications</button>
+    <button class="nav" data-page="interviews"><span>✧</span> Interviews & Follow-up</button>
+    <button class="nav" data-page="settings"><span>⚙</span> Settings</button>
+  </div>
+  <div class="side-note">🌷 A little progress every day adds up. Keep blooming, Sally!</div>
+</aside>
+<main>
+  <div class="top"><div><div class="eyebrow">YOUR CAREER JOURNEY</div><div class="hello">Hello, Sally! <span style="font-size:23px">♡</span></div><div class="sub">One step closer to the job you love.</div></div><div class="datepill" id="today"></div></div>
+
+  <section class="page active" id="page-home">
+    <div class="cards">
+      <div class="stat"><span class="emoji">📮</span><div class="slabel">Total applied</div><strong id="countApplied">0</strong><small>Applications sent</small></div>
+      <div class="stat"><span class="emoji">🌸</span><div class="slabel">To apply</div><strong id="countSaved">0</strong><small>Saved opportunities</small></div>
+      <div class="stat"><span class="emoji">💌</span><div class="slabel">Interview</div><strong id="countInterview">0</strong><small>In interview stage</small></div>
+      <div class="stat"><span class="emoji">🏆</span><div class="slabel">Offers</div><strong id="countOffer">0</strong><small>Offers received</small></div>
+    </div>
+    <div class="grid2">
+      <div class="panel"><div class="sectionhead" style="margin-top:0"><h2>My application journey</h2><span class="muted" id="progressText">0% tracked</span></div><div class="progress"><i id="progressBar" style="width:0%"></i></div><div class="muted">Keep your tracker updated after every application.</div><div class="sectionhead"><h2>Recently added jobs</h2><button class="btn soft" onclick="go('jobs')">View all</button></div><div id="recentJobs"></div></div>
+      <div class="panel"><div class="sectionhead" style="margin-top:0"><h2>Little shortcuts</h2></div><div class="quick"><button onclick="openJob()">＋ Add a job<small>Save a vacancy you found</small></button><button onclick="openApp()">✓ Log an application<small>Record where you applied</small></button><button onclick="go('interviews')">✧ Check follow-ups<small>See your next steps</small></button></div><div class="notice">✨ Job updates appear here after you connect a vacancy feed in Settings. This starter version never invents job listings.</div></div>
+    </div>
+  </section>
+
+  <section class="page" id="page-jobs">
+    <div class="sectionhead"><div><h2>New opportunities ♡</h2><div class="muted">Your collection of jobs worth checking out.</div></div><button class="btn" onclick="openJob()">＋ Add opportunity</button></div>
+    <div class="toolbar"><input class="field" id="jobSearch" placeholder="Search position or company..." oninput="renderJobs()"><select class="field" id="jobFilter" onchange="renderJobs()"><option value="">All sources</option><option>LinkedIn</option><option>Company website</option><option>Instagram</option><option>Google / RSS</option><option>Other</option></select></div>
+    <div id="jobsList" class="panel"></div>
+  </section>
+
+  <section class="page" id="page-tracker">
+    <div class="sectionhead"><div><h2>My applications ✿</h2><div class="muted">Every application counts. Track each little step.</div></div><button class="btn" onclick="openApp()">＋ Add application</button></div>
+    <div class="toolbar"><input class="field" id="appSearch" placeholder="Search company or role..." oninput="renderApps()"><select class="field" id="appFilter" onchange="renderApps()"><option value="">All statuses</option><option>Applied</option><option>Assessment</option><option>Interview</option><option>Follow-up</option><option>Offer</option><option>Rejected</option><option>Withdrawn</option></select></div>
+    <div class="tablewrap"><table class="table"><thead><tr><th>Company / Role</th><th>Date applied</th><th>Status</th><th>Next follow-up</th><th>Update</th></tr></thead><tbody id="appRows"></tbody></table></div>
+  </section>
+
+  <section class="page" id="page-interviews">
+    <div class="sectionhead"><div><h2>Interviews & follow-up ✧</h2><div class="muted">Don't lose track of the next conversation.</div></div></div>
+    <div id="followList" class="panel"></div>
+    <div class="notice">Tip: after an interview, add the feedback or next step in the application notes. Set a follow-up date so you remember when to check in.</div>
+  </section>
+
+  <section class="page" id="page-settings">
+    <div class="sectionhead"><div><h2>Your Career Bloom settings</h2><div class="muted">Connect your free job feed and keep your data safe.</div></div></div>
+    <div class="settingsgrid">
+      <div class="panel"><h3>🌷 Your job preferences</h3><p>Use these preferences when searching job sites and creating Google Alerts.</p><label class="muted">Preferred roles</label><input class="field" id="prefRoles" style="width:100%;margin:7px 0" value="Business Development, Digital Marketing, Management Trainee"><label class="muted">Preferred locations</label><input class="field" id="prefLocations" style="width:100%;margin:7px 0" value="Surabaya, Jakarta, Remote"><button class="btn soft" onclick="savePrefs()">Save preferences</button></div>
+      <div class="panel"><h3>📡 Connect vacancy feed</h3><p>Paste a public RSS feed URL (for example, the RSS link from a Google Alert). Your connected Google Sheet can be published as CSV and displayed here.</p><input class="field" id="feedUrl" placeholder="Published Google Sheets CSV URL" style="width:100%;margin:5px 0"><button class="btn" onclick="connectFeed()">Connect sheet feed</button><p id="feedStatus" class="muted">No live feed connected yet.</p></div>
+      <div class="panel"><h3>🔔 Email + Telegram alerts</h3><p>Daily email and Telegram alerts are configured in the included Google Apps Script. Add your email, Telegram bot token, and chat ID in the script, then run setup once.</p><a class="link" href="https://script.google.com/" target="_blank" rel="noopener">Open Google Apps Script ↗</a></div>
+      <div class="panel"><h3>💾 Your data</h3><p>Applications and saved jobs are stored in this browser on this device. Export a backup regularly before changing devices or clearing browser data.</p><button class="btn soft" onclick="exportData()">Export backup (.json)</button> <button class="btn ghost" onclick="document.getElementById('importFile').click()">Import backup</button><input id="importFile" type="file" accept=".json,application/json" hidden onchange="importData(event)"></div>
+    </div>
+    <div class="notice"><b>Important:</b> this starter dashboard stores application tracker data in this browser. It does not automatically sync tracker entries between your phone and laptop yet. The included Google Apps Script can send vacancy digests to email and Telegram, but it does not read private social-media accounts or submit job applications for you. Keep a JSON backup until you configure a private shared database.</div>
+  </section>
+</main>
+</div>
+
+<div class="overlay" id="jobModal"><div class="modal"><div class="modalhead"><h2>Add an opportunity ♡</h2><button class="x" onclick="closeModal('jobModal')">×</button></div><form class="modalform" id="jobForm">
+<label>Position<input name="role" required placeholder="e.g. Marketing Associate"></label><label>Company<input name="company" required placeholder="Company name"></label>
+<label>Location<input name="location" placeholder="Surabaya / Remote"></label><label>Source<select name="source"><option>LinkedIn</option><option>Company website</option><option>Instagram</option><option>Google / RSS</option><option>Other</option></select></label>
+<label>Deadline<input name="deadline" type="date"></label><label>Job link<input name="url" type="url" placeholder="https://..."></label>
+<label class="wide">Notes<textarea name="notes" placeholder="Requirements, salary, contact, anything to remember..."></textarea></label>
+<div class="wide" style="display:flex;justify-content:flex-end;gap:8px"><button type="button" class="btn ghost" onclick="closeModal('jobModal')">Cancel</button><button class="btn">Save opportunity</button></div></form></div></div>
+
+<div class="overlay" id="appModal"><div class="modal"><div class="modalhead"><h2>Log an application ✿</h2><button class="x" onclick="closeModal('appModal')">×</button></div><form class="modalform" id="appForm">
+<label>Company<input name="company" required></label><label>Position<input name="role" required></label>
+<label>Date applied<input name="date" type="date" required></label><label>Status<select name="status"><option>Applied</option><option>Assessment</option><option>Interview</option><option>Follow-up</option><option>Offer</option><option>Rejected</option><option>Withdrawn</option></select></label>
+<label>Next follow-up<input name="follow" type="date"></label><label>Job link<input name="url" type="url" placeholder="https://..."></label>
+<label class="wide">Feedback / notes<textarea name="notes" placeholder="Email response, interview notes, next steps..."></textarea></label>
+<div class="wide" style="display:flex;justify-content:flex-end;gap:8px"><button type="button" class="btn ghost" onclick="closeModal('appModal')">Cancel</button><button class="btn">Save application</button></div></form></div></div>
+
+<script>
+const KEY='careerBloom_v1';
+let data=JSON.parse(localStorage.getItem(KEY)||'{"jobs":[],"apps":[],"feed":""}');
+const $=id=>document.getElementById(id);
+const today=new Date();$('today').textContent=today.toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const save=()=>localStorage.setItem(KEY,JSON.stringify(data));
+function go(page){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$('page-'+page).classList.add('active');document.querySelectorAll('.nav').forEach(n=>n.classList.toggle('active',n.dataset.page===page));if(page==='jobs')renderJobs();if(page==='tracker')renderApps();if(page==='interviews')renderFollow();if(page==='home')renderHome();}
+document.querySelectorAll('.nav').forEach(n=>n.onclick=()=>go(n.dataset.page));
+function openJob(){$('jobModal').classList.add('show')}function openApp(){$('appModal').classList.add('show')}function closeModal(id){$(id).classList.remove('show')}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function safeUrl(u){try{let x=new URL(u);return ['http:','https:'].includes(x.protocol)?x.href:'#'}catch{return '#'}}
+$('jobForm').onsubmit=e=>{e.preventDefault();let o=Object.fromEntries(new FormData(e.target));data.jobs.unshift({...o,id:crypto.randomUUID(),created:new Date().toISOString()});save();e.target.reset();closeModal('jobModal');renderAll()};
+$('appForm').onsubmit=e=>{e.preventDefault();let o=Object.fromEntries(new FormData(e.target));data.apps.unshift({...o,id:crypto.randomUUID()});save();e.target.reset();closeModal('appModal');renderAll()};
+function renderHome(){let a=data.apps;$('countApplied').textContent=a.filter(x=>['Applied','Assessment','Interview','Follow-up','Offer','Rejected','Withdrawn'].includes(x.status)).length;$('countSaved').textContent=data.jobs.length;$('countInterview').textContent=a.filter(x=>x.status==='Interview').length;$('countOffer').textContent=a.filter(x=>x.status==='Offer').length;let pct=a.length?Math.round(a.filter(x=>x.status!=='Applied').length/a.length*100):0;$('progressText').textContent=pct+'% journey';$('progressBar').style.width=pct+'%';let recent=data.jobs.slice(0,4);$('recentJobs').innerHTML=recent.length?recent.map(jobCard).join(''):'<div class="empty"><b>Your next opportunity is waiting 🌷</b>Add a job link you find online to start your list.</div>'}
+function jobCard(j){return `<div class="job"><div><h3>${esc(j.role)} · ${esc(j.company)}</h3><p>${esc(j.location||'Location not specified')} · ${esc(j.source)} ${j.deadline?'· Deadline '+esc(j.deadline):''}</p></div><div class="jobactions">${j.url?`<a class="mini" href="${safeUrl(j.url)}" target="_blank" rel="noopener">Open ↗</a>`:''}<button class="mini" onclick="useJob('${j.id}')">Apply / track</button></div></div>`}
+function renderJobs(){let q=($('jobSearch')?.value||'').toLowerCase(),f=$('jobFilter')?.value||'';let arr=data.jobs.filter(j=>(!q||(j.role+' '+j.company).toLowerCase().includes(q))&&(!f||j.source===f));$('jobsList').innerHTML=arr.length?arr.map(jobCard).join(''):'<div class="empty"><b>No opportunities saved yet ♡</b>Add a vacancy from a job site, social post, or company career page.</div>'}
+function useJob(id){let j=data.jobs.find(x=>x.id===id);if(!j)return;go('tracker');$('appModal').classList.add('show');let f=$('appForm');f.elements.company.value=j.company;f.elements.role.value=j.role;f.elements.date.value=new Date().toISOString().slice(0,10);f.elements.url.value=j.url||''}
+function renderApps(){let q=($('appSearch')?.value||'').toLowerCase(),f=$('appFilter')?.value||'';let arr=data.apps.filter(a=>(!q||(a.company+' '+a.role).toLowerCase().includes(q))&&(!f||a.status===f));$('appRows').innerHTML=arr.length?arr.map(a=>`<tr><td><b>${esc(a.company)}</b><br><span class="muted">${esc(a.role)}</span>${a.url?`<br><a class="link" href="${safeUrl(a.url)}" target="_blank" rel="noopener">Open job link ↗</a>`:''}</td><td>${esc(a.date||'—')}</td><td><select class="status" onchange="updateApp('${a.id}','status',this.value)">${['Applied','Assessment','Interview','Follow-up','Offer','Rejected','Withdrawn'].map(s=>`<option ${a.status===s?'selected':''}>${s}</option>`).join('')}</select></td><td>${a.follow?esc(a.follow):'—'}</td><td><button class="mini" onclick="editNotes('${a.id}')">Notes / feedback</button> <button class="mini" onclick="deleteApp('${a.id}')">Delete</button></td></tr>`).join(''):'<tr><td colspan="5" class="empty"><b>No applications logged yet</b>When you apply, add it here and update its status as you hear back.</td></tr>'}
+function updateApp(id,k,v){let a=data.apps.find(x=>x.id===id);if(a){a[k]=v;save();renderAll()}}
+function editNotes(id){let a=data.apps.find(x=>x.id===id);let n=prompt('Update feedback / notes:',a.notes||'');if(n!==null){a.notes=n;save();renderAll()}}
+function deleteApp(id){if(confirm('Delete this application record?')){data.apps=data.apps.filter(x=>x.id!==id);save();renderAll()}}
+function renderFollow(){let arr=data.apps.filter(a=>a.follow||a.status==='Interview'||a.status==='Follow-up');$('followList').innerHTML=arr.length?arr.map(a=>`<div class="job"><div><h3>${esc(a.company)} · ${esc(a.role)}</h3><p>Status: ${esc(a.status)} · Follow-up: ${esc(a.follow||'Date not set')}<br>${esc(a.notes||'No notes yet.')}</p></div><button class="mini" onclick="editNotes('${a.id}')">Update notes</button></div>`).join(''):'<div class="empty"><b>Nothing pending right now ✨</b>Interview and follow-up items will appear here when you add them to your tracker.</div>'}
+function renderAll(){renderHome();renderJobs();renderApps();renderFollow()}
+function savePrefs(){localStorage.setItem('cb_roles',$('prefRoles').value);localStorage.setItem('cb_locations',$('prefLocations').value);alert('Preferences saved on this device ♡')}
+function connectFeed(){let u=$('feedUrl').value.trim();if(!u){alert('Paste your published Google Sheets CSV URL first.');return}try{new URL(u)}catch{alert('Please enter a valid URL.');return}data.feed=u;save();$('feedStatus').textContent='Feed URL saved. Use Import live feed to load rows when you are ready.';let b=document.getElementById('importFeedBtn');if(!b){b=document.createElement('button');b.id='importFeedBtn';b.className='btn soft';b.textContent='Import live feed now';b.onclick=importFeed;$('feedStatus').after(b)}}
+async function importFeed(){if(!data.feed)return;try{let r=await fetch(data.feed),t=await r.text();let rows=parseCSV(t);let head=rows.shift().map(x=>x.toLowerCase());let idx=(...names)=>head.findIndex(h=>names.includes(h));let ir=idx('role','position','title','job title'),ic=idx('company','employer'),iu=idx('url','link','job link'),iloc=idx('location'),is=idx('source');let n=0;rows.forEach(row=>{let role=row[ir],company=row[ic];if(!role||!company)return;let url=row[iu]||'';if(data.jobs.some(j=>j.url&&j.url===url))return;data.jobs.unshift({id:crypto.randomUUID(),role,company,url,location:row[iloc]||'',source:row[is]||'Google / RSS',created:new Date().toISOString()});n++});save();renderAll();alert(n+' new job(s) imported.')}catch(e){alert('Could not read this feed. Check that the Sheet is published as CSV and publicly viewable.')}} 
+function parseCSV(t){let lines=t.trim().split(/\r?\n/);return lines.map(line=>{let out=[],v='',q=false;for(let i=0;i<line.length;i++){let c=line[i];if(c==='"'&&line[i+1]==='"'&&q){v+='"';i++}else if(c==='"')q=!q;else if(c===','&&!q){out.push(v);v=''}else v+=c}out.push(v);return out})}
+function exportData(){let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='career-bloom-backup.json';a.click();URL.revokeObjectURL(a.href)}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let d=JSON.parse(r.result);if(!Array.isArray(d.jobs)||!Array.isArray(d.apps))throw 0;data=d;save();renderAll();alert('Backup imported ♡')}catch{alert('Invalid backup file')}};r.readAsText(f)}
+if(data.feed){$('feedUrl').value=data.feed;$('feedStatus').textContent='A feed URL is saved on this device.'}
+$('prefRoles').value=localStorage.getItem('cb_roles')||$('prefRoles').value;$('prefLocations').value=localStorage.getItem('cb_locations')||$('prefLocations').value;
+renderAll();
+</script>
+</body></html>
