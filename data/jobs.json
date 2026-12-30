@@ -1,33 +1,33 @@
 {
- "updatedAt": "2026-12-30T00:19:44.880Z",
+ "updatedAt": "2026-12-30T01:29:59.470Z",
  "addedLastRun": 0,
  "report": {
   "Instagram": {
-   "permintaan": 0,
+   "permintaan": 4,
    "dibaca": 48,
    "lowongan": 14,
    "masalah": []
   },
   "Threads": {
-   "permintaan": 0,
+   "permintaan": 2,
    "dibaca": 38,
    "lowongan": 8,
    "masalah": []
   },
   "Facebook": {
-   "permintaan": 0,
+   "permintaan": 2,
    "dibaca": 11,
    "lowongan": 3,
    "masalah": []
   },
   "TikTok": {
-   "permintaan": 0,
+   "permintaan": 1,
    "dibaca": 28,
    "lowongan": 1,
    "masalah": []
   },
   "LinkedIn": {
-   "permintaan": 8,
+   "permintaan": 14,
    "dibaca": 176,
    "lowongan": 133,
    "masalah": []
@@ -39,13 +39,13 @@
    "role": "Wine Consultant Club Med Ria Bintan",
    "company": "Club Med",
    "location": "Surabaya dan sekitarnya",
-   "workType": null,
+   "workType": "Contract",
    "category": "Other",
    "qualifications": [],
    "education": null,
    "experience": null,
    "salary": null,
-   "publishedAt": "2026-12-30T00:12:00Z",
+   "publishedAt": "2026-12-30T01:25:00Z",
    "deadline": null,
    "applyUrl": null,
    "applyEmail": null,
@@ -56,12 +56,12 @@
      "publishedAt": "2026-12-30T00:12:00Z"
     }
    ],
-   "text": "",
-   "closed": null,
-   "checkedAt": null,
+   "text": "Do you know Club Med?\n\nWe have nearly 70 resorts, open summer and winter, in 26 countries. We offer top-of-the-range vacations in the mountains and by the sea. Our customers are looking for happiness and freedom.\n\nWhy are you reading this ad? Because you want to be part of that little something extra that makes us different. You have the human and professional skills we're looking for.\n\nWe offer you the chance to grow and develop very quickly by joining our brilliant teams. You'll be able to travel the world.\n\nYour working environment\n\nEach Resort has several restaurants and bars, both event-oriented and more intimate, serving our Premium All Inclusive offer. These spaces allow guests to reconnect with each other, and set the pace for every highlight of the day. From the buffet to the bistronomic restaurant, from the theme bar to the tasting cellar, you'll find yourself in a multi-faceted environment. Our refined offering is built around 5 pillars: creating memorable experiences, surprising with a multitude of conceptual catering spaces, working towards the well-being of everyone (including your own), playing on the emotions and senses through staging, all in a fun, relaxed atmosphere.\n\nYou are\n\nSociable, you know how to connect with our customers and establish a relationship of trust. Efficient, you have a sense of priorities and limit waiting times Attentive, you offer a personalized service to each and every one of our customers.\n\nYou will\n\nWelcome, advise and serve custom",
+   "closed": false,
+   "checkedAt": "2026-12-30T01:29:59.470Z",
    "foundAt": "2026-12-30T00:19:44.208Z",
-   "status": "Belum Terverifikasi",
-   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
   },
   {
    "id": "linkedin-4506263571",
@@ -97,10 +97,10 @@
    "role": "Field Solution Specialist",
    "company": "Survalent",
    "location": "Surabaya, Jawa Timur",
-   "workType": null,
+   "workType": "Full-time",
    "category": "Other",
    "qualifications": [],
-   "education": null,
+   "education": "S1",
    "experience": null,
    "salary": null,
    "publishedAt": "2026-12-29T22:00:00Z",
@@ -114,23 +114,25 @@
      "publishedAt": "2026-12-29T22:00:00Z"
     }
    ],
-   "text": "",
-   "closed": null,
-   "checkedAt": null,
+   "text": "Join Survalent as a Field Solution Specialist – APAC and play a key role in delivering innovative technology solutions to the global utility industry. Combining technical expertise with customer engagement and sales strategy, you will work closely with customers and internal teams across the APAC region to develop tailored solutions, lead product demonstrations, and present complex technologies to diverse audiences. You will support strategic sales initiatives, guide Proof of Concept evaluations, and contribute to projects that address real-world utility challenges. This is an exciting opportunity to build international relationships, showcase advanced smart grid technologies, and make a meaningful impact in the evolving energy sector.\n\nKey Responsibilities:\n\nProvides technical support to sales staff and customersPreparing product and solutions presentations involving a combination of technologiesDelivering solutions and value presentations to a mixed audience of technical, management staff, and business usersDeliver Roadmap presentations on product direction and industry trendsAssisting in technical and functional RFI/RFPs and other client requests for written responsesBrainstorming sessions with customers and prospects on using various Survalent technologies in combination with industry solutions to solve real-world problemsHigh-level executive presentations will be required; therefore, proficiency in concisely delivering deeply technical solutions to non-technical executiv",
+   "closed": false,
+   "checkedAt": "2026-12-30T01:29:59.470Z",
    "foundAt": "2026-12-30T00:19:44.208Z",
-   "status": "Belum Terverifikasi",
-   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
   },
   {
    "id": "linkedin-4489789454",
    "role": "Color Quality Control",
    "company": "ECCO",
    "location": "Sidoarjo, Jawa Timur",
-   "workType": null,
+   "workType": "Full-time",
    "category": "Operations",
-   "qualifications": [],
-   "education": null,
-   "experience": null,
+   "qualifications": [
+    "Let’s embark your career milestone with us, a multinational and dynamic working environment."
+   ],
+   "education": "S1",
+   "experience": "2+ tahun",
    "salary": null,
    "publishedAt": "2026-12-29T19:00:00Z",
    "deadline": null,
@@ -143,12 +145,12 @@
      "publishedAt": "2026-12-29T19:00:00Z"
     }
    ],
-   "text": "",
-   "closed": null,
-   "checkedAt": null,
+   "text": "ECCO Tannery Indonesia Overview\n\nECCO Tannery Indonesia is part of ECCO Leather, a global leather manufacturing platform under ECCO Sko A/S, a Danish family-owned company. The business operates state-of-the-art tannery facilities across Asia, combining craftsmanship, innovation, and a strong commitment to sustainability and operational excellence.\n\nRole Overview\n\nWe are currently seeking an accomplished Color Quality Control to join our team in Sidoarjo business unit.\n\nThis role is responsible to ensure color accuracy, maintain color standard, mix and adjust color throughout the leather finishing process.\n\nThe great fit candidate for this position is detail oriented, quality driven, and experienced in color mixing.\n\nYour role will be including, but not limited to :\n\nPerform in color mixing and visual assessment using color instrumentsMonitor color consistency, color variation, and overall product appearanceEvaluate and confirm the color accuracy with standardTroubleshoot issue related to colorEnsure consistency in color quality across production batches\n\nRequirements\n\nPossess at least Bachelor’s Degree in Chemistry, Chemical Engineering, Leather Technology or any relevant backgroundAt least 2 years proven experienced in color matching and color mixing from any industriesGood understanding in color evaluation, judgementFamiliar with color measurement instruments such as spectophotometerFluency in Bahasa Indonesia and proficiency in Business English. Employment visa will not pr",
+   "closed": false,
+   "checkedAt": "2026-12-30T01:29:59.470Z",
    "foundAt": "2026-12-30T00:19:44.208Z",
-   "status": "Belum Terverifikasi",
-   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
   },
   {
    "id": "linkedin-4496854650",
@@ -300,11 +302,14 @@
    "role": "High Net Worth Specialist (East Java)",
    "company": "Sunlife",
    "location": "Surabaya, Jawa Timur",
-   "workType": null,
+   "workType": "Full-time",
    "category": "Other",
-   "qualifications": [],
-   "education": null,
-   "experience": null,
+   "qualifications": [
+    "Min of a Bachelor degree, preferably from Finance, Business and Sales background.",
+    "Having a Certification in Financial Planning, leadership and/or Sales Management are preferableA 5 years plus of experience in Bancassurance business or BankingExperience in legacy & wealth planing"
+   ],
+   "education": "S1",
+   "experience": "5+ tahun",
    "salary": null,
    "publishedAt": "2026-12-29T14:00:00Z",
    "deadline": null,
@@ -317,12 +322,12 @@
      "publishedAt": "2026-12-29T14:00:00Z"
     }
    ],
-   "text": "",
-   "closed": null,
-   "checkedAt": null,
+   "text": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best self. You'll work with dynamic colleagues - experts in their fields - who are eager to share their knowledge with you. Your leaders will inspire and help you reach your potential and soar to new heights. Every day, you'll have new and exciting opportunities to make life brighter for our Clients - who are at the heart of everything we do.\n\nAt Sun Life, we're driven by our Purpose: helping our Clients achieve lifetime financial security and live healthier lives. Our values shape how we work: caring, authentic, bold, inspiring, and impactful.\n\nWhen you join Sun Life, you'll work with passionate colleagues and empowering leaders who support your growth and celebrate your contributions, so you can make a meaningful difference in our Clients' lives.\n\nDiscover how you can make a difference in the lives of individuals, families and communities around the world.\n\nJob Description:\n\nPreferred skills:\n\nSuccessful experience as a sales representative or sales manager, consistently meeting or exceeding targetsCommitted to continuous education through workshops, seminars and conferencesDemonstrated ability to communicate, present and influence credibly and effectively at all levels of the organizationProven ability to drive the sales process from plan to closeStrong business sense and industry expertise\n\nQualifications :\n\nMin of a Bachelor degree, preferab",
+   "closed": false,
+   "checkedAt": "2026-12-30T01:29:59.470Z",
    "foundAt": "2026-12-30T00:19:44.208Z",
-   "status": "Belum Terverifikasi",
-   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
   },
   {
    "id": "linkedin-4457522998",
@@ -488,11 +493,11 @@
    "role": "Meta Ads & Google Ads Specialist (On-site, Surabaya)",
    "company": "DMS Group",
    "location": "Surabaya, Jawa Timur",
-   "workType": null,
+   "workType": "Part-time",
    "category": "Digital Marketing",
    "qualifications": [],
    "education": null,
-   "experience": null,
+   "experience": "1+ tahun",
    "salary": null,
    "publishedAt": "2026-12-29T10:00:00Z",
    "deadline": null,
@@ -505,12 +510,12 @@
      "publishedAt": "2026-12-29T10:00:00Z"
     }
    ],
-   "text": "",
-   "closed": null,
-   "checkedAt": null,
+   "text": "Part-time to Full-time\n\nAbout the Role\n\nWe are looking for a Meta Ads & Google Ads Specialist to plan, run and optimize paid campaigns for our clients. This role starts part-time, with the opportunity to move to full-time.\n\nWhat You'll Do\n\nPlan, set up and manage campaigns on Meta Ads (Facebook & Instagram) and Google AdsResearch keywords and target audiencesWrite ad copy and coordinate on visuals and landing pagesSet up and check conversion trackingMonitor budgets and performance, and run A/B tests to improve resultsPrepare regular performance reports with clear recommendations\n\nWhat We're Looking For\n\nAt least 1 year of hands-on experience with Meta Ads and Google AdsFamiliar with Meta Ads Manager and Google AdsAble to read metrics such as CTR, CPC, CPA and ROASDetail-oriented, analytical and able to communicate clearlyWilling to work on-site in Surabaya\n\nBonus Points\n\nExperience with Google Analytics 4 and Google Tag ManagerBasic design or video editing skills (Canva, CapCut)Good EnglishGoogle Ads or Meta certification",
+   "closed": false,
+   "checkedAt": "2026-12-30T01:29:59.470Z",
    "foundAt": "2026-12-30T00:19:44.208Z",
-   "status": "Belum Terverifikasi",
-   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
   },
   {
    "id": "linkedin-4504652387",
@@ -854,16 +859,25 @@
    "role": "Channel Sales (Sell Out)",
    "company": "Dahua Vision Technology Indonesia",
    "location": "Surabaya, Jawa Timur",
-   "workType": null,
+   "workType": "Full-time",
    "category": "Sales & Retail",
-   "qualifications": [],
-   "education": null,
-   "experience": null,
+   "qualifications": [
+    "1. Minimum 3 years experiences or more in Sales",
+    "2. Experiences in IT Products, CCTV Preferred",
+    "3. Can speak English preferred",
+    "4. Bachelor degree",
+    "5. Familiar and willing to be placed in needed locations",
+    "Send CV to",
+    "Subject: Channel Sales",
+    "Surabaya"
+   ],
+   "education": "S1",
+   "experience": "3+ tahun",
    "salary": null,
    "publishedAt": "2026-12-29T04:00:00Z",
    "deadline": null,
    "applyUrl": null,
-   "applyEmail": null,
+   "applyEmail": "dhean.tanamal@dahuatech.com",
    "sources": [
     {
      "platform": "LinkedIn",
@@ -871,12 +885,12 @@
      "publishedAt": "2026-12-29T04:00:00Z"
     }
    ],
-   "text": "",
-   "closed": null,
-   "checkedAt": null,
+   "text": "Channel Sales (Sell Out)\n\nResponsibilities:\n\n1. Channel Partner Enablement & Training\n\nConduct Product & Sales Training: Organize and lead regular training sessions for partner sales teams on new and existing products, key features, competitive advantages, and unique selling propositions.\n\nSales Tool Development: Create and distribute effective sales collateral, including product brochures, demo, and presentation that partners can use directly with their end-user clients.\n\nTechnical Support Liaison: Act as the first line of support for partners technical questions, working closely with the internal technical team to provide timely solutions.\n\n2. Relationship & Portfolio Management\n\nKey Account Management for Partners: Build and maintain strong, strategic relationships with the dealer owner and their sales teams.\n\nNew Partner Onboarding: Searching for new, high-potential dealers to expand market coverage.\n\nRequirements:\n\n1. Minimum 3 years experiences or more in Sales\n\n2. Experiences in IT Products, CCTV Preferred\n\n3. Can speak English preferred\n\n4. Bachelor degree\n\n5. Familiar and willing to be placed in needed locations\n\nSend CV to dhean.tanamal@dahuatech.com\n\nSubject: Channel Sales - Surabaya",
+   "closed": false,
+   "checkedAt": "2026-12-30T01:29:59.470Z",
    "foundAt": "2026-12-30T00:19:44.208Z",
-   "status": "Belum Terverifikasi",
-   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
   },
   {
    "id": "instagram-DhhJJvhgR95",
@@ -1136,6 +1150,44 @@
    "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
   },
   {
+   "id": "linkedin-4505558563",
+   "role": "Retention Officer (Surabaya)",
+   "company": "PT Cyberindo Aditama (CBN)",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Full-time",
+   "category": "Customer Relations",
+   "qualifications": [
+    "Minimal Gelar sarjana dalam bidang pendidikan apapun.",
+    "Terbuka untuk Fresh GraduateMinimal 1 tahun pengalaman dalam yang samaMampu mengelola portfolio pelanggan secara berkelanjutan.",
+    "Mampu mengembangkan peluang tambahan pada pelanggan existing.",
+    "Mengelola pipeline dan opportunity hingga closing.",
+    "Mengelola informasi pelanggan dan aktivitas account.",
+    "Mampu menyusun strategi pengembangan revenue pelanggan existing.",
+    "Mampu mengoordinasikan kebutuhan pelanggan dengan fungsi internal.",
+    "Bersedia ditempatkan di Area Surabaya, Jawa Timur"
+   ],
+   "education": "S1",
+   "experience": "Fresh graduate / tanpa pengalaman",
+   "salary": null,
+   "publishedAt": "2026-12-29T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4505558563/",
+     "publishedAt": "2026-12-28T00:00:00Z"
+    }
+   ],
+   "text": "Deskripsi Kerja\n\nBertanggung jawab dalam mengoptimalkan nilai bisnis pelanggan Enterprise melalui pengelolaan hubungan pelanggan, peningkatan penggunaan layanan, serta pengembangan peluang cross-selling dan up-selling untuk mempertahankan dan meningkatkan revenue klien existing.\nMengelola portfolio pelanggan existing.\nMenjaga customer relationship dan customer satisfaction.\nMengidentifikasi kebutuhan tambahan pelanggan.\nMengembangkan peluang upgrade dan bundling solution.\nMengendalikan potensi churn dan downgrade.\n\nKualifikasi\n\nMinimal Gelar sarjana dalam bidang pendidikan apapun.\nTerbuka untuk Fresh GraduateMinimal 1 tahun pengalaman dalam yang samaMampu mengelola portfolio pelanggan secara berkelanjutan.\nMampu mengembangkan peluang tambahan pada pelanggan existing.\nMengelola pipeline dan opportunity hingga closing.\nMengelola informasi pelanggan dan aktivitas account.\nMampu menyusun strategi pengembangan revenue pelanggan existing.\nMampu mengoordinasikan kebutuhan pelanggan dengan fungsi internal.\nBersedia ditempatkan di Area Surabaya, Jawa Timur",
+   "closed": false,
+   "checkedAt": "2026-12-30T01:29:59.470Z",
+   "foundAt": "2026-12-30T00:19:44.208Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
+  },
+  {
    "id": "facebook-1089993077441378",
    "role": "English Teacher / Math Teacher",
    "company": null,
@@ -1202,35 +1254,6 @@
    "foundAt": "2026-12-30T00:19:44.208Z",
    "status": "Aktif",
    "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
-  },
-  {
-   "id": "linkedin-4505558563",
-   "role": "Retention Officer (Surabaya)",
-   "company": "PT Cyberindo Aditama (CBN)",
-   "location": "Surabaya, Jawa Timur",
-   "workType": null,
-   "category": "Customer Relations",
-   "qualifications": [],
-   "education": null,
-   "experience": null,
-   "salary": null,
-   "publishedAt": "2026-12-28T00:00:00Z",
-   "deadline": null,
-   "applyUrl": null,
-   "applyEmail": null,
-   "sources": [
-    {
-     "platform": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4505558563/",
-     "publishedAt": "2026-12-28T00:00:00Z"
-    }
-   ],
-   "text": "",
-   "closed": null,
-   "checkedAt": null,
-   "foundAt": "2026-12-30T00:19:44.208Z",
-   "status": "Belum Terverifikasi",
-   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
   },
   {
    "id": "linkedin-4410297799",
@@ -3880,6 +3903,35 @@
    "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
   },
   {
+   "id": "linkedin-4505984281",
+   "role": "HR Intern - JW Marriott Surabaya",
+   "company": "Marriott International",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Internship",
+   "category": "Human Resources",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-24T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4505984281/",
+     "publishedAt": "2026-12-23T00:00:00Z"
+    }
+   ],
+   "text": "Additional Information\n\nJob Number26166417\n\nJob CategoryManagement Development Programs/Interns\n\nLocationJalan Embong Malang 85-89, Surabaya Jawa 60261, Indonesia VIEW ON MAP\n\nScheduleFull Time\n\nLocated Remotely?N\n\nPosition Type Non-Management\n\nBuild upon your classroom studies through our Hotel Internship Program opportunities. You will learn first-hand about a hotel's operations. Our Hotel Internship Program allows you to truly experience the industry from the ground up, where our founders and many of our leaders began. You will get immersed in Marriott's culture and business and find your true calling in the travel industry. Our internships are typically available in many different areas of the hotel. By gaining hands-on experience in the exciting world of hotel management, you�ll be better prepared to pursue opportunities post graduation. Here�s to exploring, kickstarting your dream career, and joining us on your journey!\n\nTo be considered for an internship, you must be a current college or university student. Want to join us? Apply now!\n\nMarriott International is the world�s largest hotel company, with more brands, more hotels and more opportunities for associates to grow and succeed. We believe a great career is a journey of discovery and exploration. So, we ask, where will your journey take you?\n\nmarriotthotelinternship\n\nAt Marriott International, we are dedicated to being an equal opportunity employer, welcoming all and providing access to opportunity. We actively fos",
+   "closed": false,
+   "checkedAt": "2026-12-30T01:29:59.470Z",
+   "foundAt": "2026-12-30T00:19:44.208Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
+  },
+  {
    "id": "threads-DhTRitpkjeq",
    "role": "Admin Marketplace",
    "company": "CV ARUNIKA PANGAN SEJAHTERA",
@@ -4048,35 +4100,6 @@
     {
      "platform": "LinkedIn",
      "url": "https://www.linkedin.com/jobs/view/4504658797/",
-     "publishedAt": "2026-12-23T00:00:00Z"
-    }
-   ],
-   "text": "",
-   "closed": null,
-   "checkedAt": null,
-   "foundAt": "2026-12-30T00:19:44.208Z",
-   "status": "Belum Terverifikasi",
-   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
-  },
-  {
-   "id": "linkedin-4505984281",
-   "role": "HR Intern - JW Marriott Surabaya",
-   "company": "Marriott International",
-   "location": "Surabaya, Jawa Timur",
-   "workType": "Internship",
-   "category": "Human Resources",
-   "qualifications": [],
-   "education": null,
-   "experience": null,
-   "salary": null,
-   "publishedAt": "2026-12-23T00:00:00Z",
-   "deadline": null,
-   "applyUrl": null,
-   "applyEmail": null,
-   "sources": [
-    {
-     "platform": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4505984281/",
      "publishedAt": "2026-12-23T00:00:00Z"
     }
    ],
