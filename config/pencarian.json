@@ -1,0 +1,23 @@
+{
+  "_petunjuk": "Ubah daftar di bawah untuk mengatur pencarian. Setiap baris = 1 permintaan SocialTap per hari. Tanpa akun batasnya 25 permintaan per hari.",
+  "batasPermintaanPerHari": 23,
+  "umurMaksimalHari": 30,
+  "detailLinkedInPerHari": 8,
+  "posterOcrPerHari": 30,
+  "prioritasPosisi": ["business development", "digital marketing", "marketing", "social media", "content", "admin", "finance", "accounting", "business analyst", "management trainee", "customer", "human resources", "hr", "operation", "staff", "fresh graduate"],
+  "linkedin": [
+    { "query": "fresh graduate", "location": "Surabaya, East Java, Indonesia", "period": "7" },
+    { "query": "business development", "location": "Surabaya, East Java, Indonesia", "period": "7" },
+    { "query": "digital marketing", "location": "Surabaya, East Java, Indonesia", "period": "7" },
+    { "query": "admin", "location": "Surabaya, East Java, Indonesia", "period": "7" },
+    { "query": "staff", "location": "Bojonegoro, East Java, Indonesia", "period": "30" },
+    { "query": "work from home", "location": "Indonesia", "period": "7" }
+  ],
+  "akunInstagram": ["surabaya.karir", "infoloker_surabaya", "lokerbojonegoroupdate", "lokerbojonegorotuban"],
+  "kataKunciInstagram": [],
+  "kataKunciThreads": ["loker surabaya", "loker wfh"],
+  "halamanFacebook": ["pintukarirdotcom"],
+  "kataKunciFacebook": ["lowongan kerja surabaya"],
+  "kataKunciTikTok": ["loker surabaya"],
+  "halamanKarirPerusahaan": []
+}
