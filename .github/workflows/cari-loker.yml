@@ -1,0 +1,33 @@
+name: Cari lowongan harian
+on:
+  schedule:
+    - cron: '17 23 * * *' # sekitar 06.17 WIB setiap hari
+  workflow_dispatch:
+    inputs:
+      kata_kunci:
+        description: 'Kata kunci tambahan (boleh kosong), mis. admin gresik'
+        required: false
+permissions:
+  contents: write
+concurrency: cari-loker
+jobs:
+  cari:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - name: Cari lowongan
+        env:
+          SOCIALTAP_API_KEY: ${{ secrets.SOCIALTAP_API_KEY }}
+          KATA_KUNCI: ${{ inputs.kata_kunci }}
+        run: node scripts/cari-loker.mjs "$KATA_KUNCI"
+      - name: Simpan hasil
+        run: |
+          git config user.name "career-bloom-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Lowongan $(date -u +%F)" && git pull --rebase && git push)
