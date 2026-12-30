@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-30T01:29:59.470Z",
- "addedLastRun": 0,
+ "updatedAt": "2026-12-30T23:50:22.320Z",
+ "addedLastRun": 44,
  "report": {
   "Instagram": {
    "permintaan": 4,
    "dibaca": 48,
-   "lowongan": 14,
+   "lowongan": 13,
    "masalah": []
   },
   "Threads": {
    "permintaan": 2,
-   "dibaca": 38,
-   "lowongan": 8,
+   "dibaca": 39,
+   "lowongan": 0,
    "masalah": []
   },
   "Facebook": {
@@ -22,18 +22,1241 @@
   },
   "TikTok": {
    "permintaan": 1,
-   "dibaca": 28,
-   "lowongan": 1,
+   "dibaca": 30,
+   "lowongan": 2,
    "masalah": []
   },
   "LinkedIn": {
    "permintaan": 14,
-   "dibaca": 176,
-   "lowongan": 133,
+   "dibaca": 181,
+   "lowongan": 132,
    "masalah": []
+  },
+  "OCR": {
+   "permintaan": 0,
+   "dibaca": 0,
+   "lowongan": 0,
+   "masalah": [
+    "fetch failed"
+   ]
   }
  },
  "jobs": [
+  {
+   "id": "linkedin-4505700663",
+   "role": "Logistics Staff",
+   "company": "PSA BDP",
+   "location": "Surabaya dan sekitarnya",
+   "workType": "Full-time",
+   "category": "Operations",
+   "qualifications": [
+    "Job Requirements",
+    "Please note: There is no relocation or immigration assistance associated with this opening.",
+    "Compensation based on experience. We offer a very competitive salary, full benefits, matching 401(k), tuition reimbursement, and casual dress environment.",
+    "Please visit our website: www.psabdp.com",
+    "This is a great opportunity to advance your career! Come join our growing PSA BDP team!",
+    "The Employer of Choice",
+    "Follow PSA BDP Career Pages!",
+    "Facebook l Twitter l LinkedIn"
+   ],
+   "education": "Diploma",
+   "experience": "2+ tahun",
+   "salary": null,
+   "publishedAt": "2026-12-30T23:16:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4505700663/",
+     "publishedAt": "2026-12-30T23:16:00Z"
+    }
+   ],
+   "text": "Job Description\n\nAbout PSA BDP:\n\nPSA BDP, a member of the PSA Group, is a leading provider of globally integrated and port-centric supply chain, transportation, and logistics solutions. The company is headquartered in Philadelphia, PA, and employs more than 5,500 people worldwide.\n\nWe are a team that celebrates our unique diversity and close-knit community atmosphere. Our core values begin at the very top and span the broad reach of our global community.\n\nWe offer dynamic careers for those individuals looking to be a part of something bigger and provide unequivocal opportunities for growth within the organization.\n\nPSA BDP serves over 5,000 customers, including some of the world's leading multinational companies within the chemical, retail & consumer, life sciences & pharmaceuticals, and electric vehicle & industrial verticals.\n\nJob Description:\n\nTo ensure all export/import documents are being processed completely, accurately and timely following the right system and procedure in order to achieve service excellence.\n\nResponsibilities:\n\nPrepare and submit import customs declarations (PIB) through the CEISA 4.0 customs system.\nPrepare, verify, and maintain import documentation, including: Commercial Invoice, Packing List, Bill of Lading (B/L) or Air Waybill (AWB), Certificate of Origin (COO/SKA) if required, Import Declaration (PIB), Import permits and supporting documents if applicable.\nVerify HS Codes, product descriptions, quantities, customs values, and country of origin.\nE",
+   "closed": false,
+   "checkedAt": "2026-12-30T23:50:22.320Z",
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
+  },
+  {
+   "id": "linkedin-4506574234",
+   "role": "Medical Representative - Surabaya",
+   "company": "PT Kalventis Sinergi Farma",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Full-time",
+   "category": "Other",
+   "qualifications": [
+    "What We’re Looking For",
+    "A Diploma graduate in Medicine, Pharmacy, or Life Sciences (Biology, etc.).",
+    "Experience in sales or medical promotion is preferred.",
+    "Strong communication, negotiation, and relationship-building skills.",
+    "Willingness to learn and grow in a dynamic, target-driven environment.",
+    "Familiar with pharmacy channels, sales planning, and CRM tools (e.g., OPTIMA).",
+    "Passionate about healthcare, ethical promotion, and continuous learning."
+   ],
+   "education": "Diploma",
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T20:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506574234/",
+     "publishedAt": "2026-12-30T20:00:00Z"
+    }
+   ],
+   "text": "Responsibilities\n\n🔍 What You’ll Do:\n\nEngage doctors, pharmacists, and healthcare professionals through effective, science-based presentations.\nBuild and maintain relationships with key opinion leaders (KOLs) and potential prescribers.\nIdentify new business opportunities in community and hospital settings.\nMonitor market trends, competitor activities, and customer insights to develop winning strategies.\nCollaborate with distributors to ensure smooth product availability and market coverage.\nExecute strategic sales plans, achieve targets, and provide regular field activity reports.\nParticipate in medical events, round-table discussions, and conferences to support product visibility.\n\nRequirements\n\n✅ What We’re Looking For\n\nA Diploma graduate in Medicine, Pharmacy, or Life Sciences (Biology, etc.).\nExperience in sales or medical promotion is preferred.\nStrong communication, negotiation, and relationship-building skills.\nWillingness to learn and grow in a dynamic, target-driven environment.\nFamiliar with pharmacy channels, sales planning, and CRM tools (e.g., OPTIMA).\nPassionate about healthcare, ethical promotion, and continuous learning.",
+   "closed": false,
+   "checkedAt": "2026-12-30T23:50:22.320Z",
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
+  },
+  {
+   "id": "linkedin-4490422334",
+   "role": "Senior Sales Engineer - Indonesia",
+   "company": "Sophos",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T18:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4490422334/",
+     "publishedAt": "2026-12-30T18:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4507394554",
+   "role": "Partnership Manager, Consumer Banking Group",
+   "company": "DBS Bank",
+   "location": "Surabaya, Jawa Timur",
+   "workType": null,
+   "category": "Business Development",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T17:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4507394554/",
+     "publishedAt": "2026-12-30T17:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4410785650",
+   "role": "Thumbnail Designer",
+   "company": "MrBeast",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T16:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4410785650/",
+     "publishedAt": "2026-12-30T16:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4497480098",
+   "role": "Project Manager (Location: Indonesia or the Philippines)",
+   "company": "International Institute for Sustainable Development",
+   "location": "Jakarta Metropolitan Area",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T16:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4497480098/",
+     "publishedAt": "2026-12-30T16:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4500216894",
+   "role": "Senior Sales Engineer I",
+   "company": "AppLogic Networks",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T15:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4500216894/",
+     "publishedAt": "2026-12-30T15:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4490192635",
+   "role": "Container Surveyor (Surabaya)",
+   "company": "Meratus Group",
+   "location": "Surabaya dan sekitarnya",
+   "workType": "Full-time",
+   "category": "Other",
+   "qualifications": [
+    "Pendidikan minimum SMU, SMK, atau sederajat.",
+    "Berpengalaman sebagai Container Surveyor minimal 1 tahun.",
+    "Memiliki pemahaman tentang standar survey IICL."
+   ],
+   "education": "SMK",
+   "experience": "1+ tahun",
+   "salary": null,
+   "publishedAt": "2026-12-30T13:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4490192635/",
+     "publishedAt": "2026-12-30T13:00:00Z"
+    }
+   ],
+   "text": "About The Job Container Surveyor (Surabaya)\n\nTugas utama Surveyor CLC adalah mengecek kondisi fisik dan surat-surat kontainer yang keluar-masuk depo, termasuk kontainer yang selesai diperbaiki. Peran ini memastikan semua kontainer layak pakai dan sesuai standar sebelum dipakai pelanggan. Bertanggung jawab penuh menjaga kualitas kontainer lewat pencatatan yang akurat, pemasangan stiker/label, dan penyampaian informasi status kontainer secara jelas.\n\n﻿\n\nJob Description\n\nMelakukan pemeriksaan container yang masuk atau keluar depo dan container setelah di-repair berdasarkan standar survey container yang telah ditetapkan.\nMendokumentasikan hasil survey container ke dalam dokumen sesuai dengan persyaratan yang telah ditetapkan.\nMenempelkan stiker \"Rusak /Proses Claim /Washing\" pada container yang berdasarkan hasil survey tidak dinyatakan available.\nMengkomunikasikan hasil survey container terutama jika terdapat kerusakan kepada pengguna jasa.\nMemastikan penerapan QSHE pada aktivitas survey container.\n\nJob Requirements\n\nPendidikan minimum SMU, SMK, atau sederajat.\nBerpengalaman sebagai Container Surveyor minimal 1 tahun.\nMemiliki pemahaman tentang standar survey IICL.",
+   "closed": false,
+   "checkedAt": "2026-12-30T23:50:22.320Z",
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
+  },
+  {
+   "id": "linkedin-4489830786",
+   "role": "Lead Partner Account Technology Strategist",
+   "company": "Citrix",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T13:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4489830786/",
+     "publishedAt": "2026-12-30T13:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506523525",
+   "role": "Basketball Coach",
+   "company": "Fitness Fortitude",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T12:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506523525/",
+     "publishedAt": "2026-12-30T12:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4500088667",
+   "role": "Nurse (Club Med Japan) Club Med Ria Bintan",
+   "company": "Club Med",
+   "location": "Surabaya dan sekitarnya",
+   "workType": "Contract",
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T11:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4500088667/",
+     "publishedAt": "2026-12-30T11:00:00Z"
+    }
+   ],
+   "text": "You are\n\nAttentive, you are a good listener. Your observations skills ensure accurate diagnosis. Responsible, you advise our customers and ensure they feel healthy. Effective decision-maker, acting on your diagnosis to provide solutions.\n\nYou will\n\nIdentify the patient's condition (feeling, pain), perform first aid, assess whether medical care is essential and update the nursing care file Check the hygiene and safety of the resort and report any malfunctions Manage inventory and material orders Train service managers on how to behave in the event of an accident and to have a preventive role with regard to the personnel. Draw up a file for the care of a patient at home by Europ Assistance and coordinate the interventions. Collaborate with local doctors and medical structures and guarantee them technical assistance Ensure compliance with Club Med health and safety rules and the maintenance of the assets\n\nIn becoming a G.O Nurse, you will benefit from the infrastructures and activities offered by Club Med. And if you get the urge, you can even step on stage to show your talent!\n\nSo what are you waiting for? Pack your bags!\n\nAll our positions are open to people with disabilities.",
+   "closed": false,
+   "checkedAt": "2026-12-30T23:50:22.320Z",
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
+  },
+  {
+   "id": "linkedin-4506510811",
+   "role": "PPM Analyst - Zurich Asuransi Indonesia",
+   "company": "Zurich Insurance",
+   "location": "Jakarta Metropolitan Area",
+   "workType": null,
+   "category": "Business Analyst",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T11:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506510811/",
+     "publishedAt": "2026-12-30T11:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506513557",
+   "role": "Business Relationship Manager - Zurich Asuransi Indonesia",
+   "company": "Zurich Insurance",
+   "location": "Jakarta Metropolitan Area",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T11:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506513557/",
+     "publishedAt": "2026-12-30T11:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "instagram-Dhkc22aSOfc",
+   "role": "Graphic Designer / Desain Grafis",
+   "company": null,
+   "location": "Surabaya",
+   "workType": null,
+   "category": "Content & Social Media",
+   "qualifications": [
+    "Lulusan DKV.",
+    "Pria lajang, maksimal 23 tahun.",
+    "Menguasai Illustrator, Photoshop, CorelDRAW, Canva, aplikasi desain lainnya.",
+    "Kreatif dan memiliki kemampuan desain yang baik.",
+    "Memiliki kendaraan sendiri (R2).",
+    "Memahami social media dan AI.",
+    "Bisa bekerja sama dalam tim.",
+    "Komunikatif dan mengikuti tren.",
+    "Berdomisili di Surabaya."
+   ],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T10:35:34Z",
+   "deadline": "2026-12-31",
+   "applyUrl": null,
+   "applyEmail": "arif@jadicomm.com",
+   "sources": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/Dhkc22aSOfc/",
+     "publishedAt": "2026-12-30T10:35:34Z"
+    }
+   ],
+   "text": "📢 LOWONGAN JUNIOR GRAPHIC DESIGNER\nKamu punya kemampuan desain grafis, kreatif, dan selalu punya ide baru?\nYuk, bergabung bersama JADICOMM\n\nKami membuka kesempatan buat kamu yang mau maju dan mendapatkan pengalaman di industri kreatif bidang Corporate & Medical Event Organizer.\n\nKualifikasi:\n✅ Lulusan DKV.\n✅ Pria lajang, maksimal 23 tahun.\n✅ Menguasai Illustrator, Photoshop, CorelDRAW, Canva, aplikasi desain lainnya.\n✅ Kreatif dan memiliki kemampuan desain yang baik.\n✅ Memiliki kendaraan sendiri (R2).\n✅ Memahami social media dan AI.\n✅ Bisa bekerja sama dalam tim.\n✅ Komunikatif dan mengikuti tren.\n✅ Berdomisili di Surabaya.\n\nCara Melamar:\nKirimkan CV, foto terbaru, dokumen pendukung, & contoh desainmu ke:\n📩 arif@jadicomm.com\nBatas akhir : 31 Desember 2026\n\nJangan lewatkan kesempatan ini. Jadilah bagian dari tim kreatif JADICOMM.\n\n#LowonganKerja #LokerSurabaya #DesainGrafis #LowonganSurabaya #Jadicomm",
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506675853",
+   "role": "Sales Manager",
+   "company": "ArkTalents",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T10:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506675853/",
+     "publishedAt": "2026-12-29T10:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T00:19:44.208Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506510791",
+   "role": "Social Media & Content Specialist",
+   "company": "miniletics",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Full-time",
+   "category": "Content & Social Media",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T10:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": "hiring@miniletics.com",
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506510791/",
+     "publishedAt": "2026-12-30T10:00:00Z"
+    }
+   ],
+   "text": "Miniletics is hiring a Social Media & Content Specialist\n\nFull-time in Surabaya\n\n“Which leggings should I wear for my first 5K?”\n\nCan you turn that question into a helpful reply, a 15-second Reel, or an entire campaign? If you already have an idea, we’d love to hear it.\n\nMiniletics is an Indonesian women’s activewear brand. On our small team, you’ll help shape our social media strategy, pitch campaigns and write the stories that bring those ideas to life.\n\nWhat you’ll do· Help shape our social media strategy. Use audience questions, cultural trends and performance data to decide which stories to tell, where to share them and what success looks like.\n\n· Develop campaign ideas for product launches and community events. Write the creative brief, plan the rollout and work with the team to produce the content.\n\n· Find fresh angles in everyday moments, product details and community conversations. Turn them into captions, Stories and short video scripts with a clear hook and a distinct Miniletics voice.\n\n· Run the daily calendar across Instagram, TikTok, Facebook and YouTube Shorts. Publish posts, reply to comments and DMs, and spot stories in the conversation.\n\n· Review what people watched, saved and shared. Tell the team what you learned and what you’d try next.\n\nWhat makes you a great fitWe especially welcome copywriters, journalists and editors.\n\n· You think like a journalist and write like a copywriter. You spot the detail that makes a story worth sharing and write naturally in",
+   "closed": false,
+   "checkedAt": "2026-12-30T23:50:22.320Z",
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
+  },
+  {
+   "id": "linkedin-4505358709",
+   "role": "Field Marketing Executive",
+   "company": "Laku6.com",
+   "location": "Surabaya dan sekitarnya",
+   "workType": "Contract",
+   "category": "Digital Marketing",
+   "qualifications": [
+    "1-2 years of experience in field marketing, event marketing, activation, trade marketing, partnership or related marketing roles.",
+    "Fresh graduates with relevant internship or organizational experience in events/marketing may also be considered.",
+    "Experience in retail, e-commerce, consumer tech or multi-store businesses is a plus.",
+    "Hands-on experience supporting events, activations or offline marketing activities.",
+    "Good coordination and communication skills, with the ability to work with internal teams, vendors and external partners.",
+    "Organised and detail-oriented, with good follow-up skills.",
+    "Comfortable working in the field and travelling between MauJual locations when required.",
+    "Comfortable working with Google Sheets/Excel for basic tracking and reporting.",
+    "Proactive, adaptable and able to solve problems on the ground.",
+    "Good Bahasa Indonesia communication skills; basic-to-good English is a plus."
+   ],
+   "education": null,
+   "experience": "1–2 tahun",
+   "salary": null,
+   "publishedAt": "2026-12-30T10:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4505358709/",
+     "publishedAt": "2026-12-30T10:00:00Z"
+    }
+   ],
+   "text": "Carousell Group is the leading multi-category platform for secondhand in Greater Southeast Asia on a mission to make secondhand the first choice. Founded in August 2012 in Singapore, the Group has a leading presence in seven markets under the brands Carousell, Carousell Media Group, Cho Tot, Laku6, LuxLexicon, Mudah.my, OneShift, REFASH and Revo Financial, serving tens of millions of monthly active users. Carousell is backed by leading investors including Telenor Group, Rakuten Ventures, Naver, STIC Investments, 500 Global and Peak XV Partners (formerly known as Sequoia Capital India). Visit here for more information.\n\nLaku6 is the leading AI-first end-to-end electronics recommerce platform in Indonesia where our technology has helped over 500,000 users sell their gadgets directly for cash or via Trade-In with leading eCommerce Partners. and in over 1,000 offline retail shops. We believe that making it easier for sellers to sell and safer for buyers to buy used-electronics and smartphones is a critical step to achieving that. Laku6 is part of Carousell Group, the leading multi-category platform for secondhand in Greater Southeast Asia on a mission to make secondhand the first choice. Founded in August 2012 in Singapore, the Group has a leading presence in seven markets under the brands Carousell, Carousell Media Group, Cho Tot, Laku6, LuxLexicon, Mudah.my, OneShift, REFASH and Revo Financial, serving tens of millions of monthly active users. Carousell is backed by leading inv",
+   "closed": false,
+   "checkedAt": "2026-12-30T23:50:22.320Z",
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
+  },
+  {
+   "id": "linkedin-4505356746",
+   "role": "Counsellor - UK/IE (West Surabaya)",
+   "company": "IDP Education Ltd",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Full-time",
+   "category": "Other",
+   "qualifications": [],
+   "education": "S1",
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T10:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4505356746/",
+     "publishedAt": "2026-12-30T10:00:00Z"
+    }
+   ],
+   "text": "About IDP\n\nIDP is the global leader in international education services, delivering global success to students, test takers and our partners, through trusted human relationships, digital technology and customer research. An Australian-listed company, we operate in more than 50 countries around the world.\n\nOur team is comprised of over 7,000 people of various nationalities, ages and cultural backgrounds. Proudly customer-first, our expert people are powered by global technology. Together, we offer unmatched services, helping local dreams become realities, all over the world.\n\nLearn more at www.careers.idp.com﻿\n\nRole purpose\n\nThe Education Counsellor will provide excellent counselling services to guide international students to find the institution that best meets their learning and career aspirations, including providing students with the right information and advice on United Kingdom studies opportunities and local education system, culture and geographic region, assisting with application documentation, facilitating enrolments, and promoting IDP products and services.\n\nKey Accountabilities\n\nDrive achievement of your pipeline goals, customer satisfaction, and advocacy targets through each stage of the student journey, including promoting student essential products and services, managing and maintaining leads and successful applications, seeking referral opportunities, encouraging and participating in event and lead generating activity, database maintenance.\nProvide outstandin",
+   "closed": false,
+   "checkedAt": "2026-12-30T23:50:22.320Z",
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
+  },
+  {
+   "id": "linkedin-4506510709",
+   "role": "Information Technology Specialist",
+   "company": "UFO Elektronika",
+   "location": "Surabaya, Jawa Timur",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T10:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506510709/",
+     "publishedAt": "2026-12-30T10:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4505368227",
+   "role": "Office Manager",
+   "company": "IDP Education Ltd",
+   "location": "Surabaya, Jawa Timur",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T10:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4505368227/",
+     "publishedAt": "2026-12-30T10:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506516406",
+   "role": "Cloud/DevOps Consultant",
+   "company": "kloia",
+   "location": "Jakarta Metropolitan Area",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T10:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506516406/",
+     "publishedAt": "2026-12-30T10:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506501817",
+   "role": "Industrial HVAC Sales Engineer - Chiller & Industrial Cooling Systems",
+   "company": "Compass Point Hires",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T10:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506501817/",
+     "publishedAt": "2026-12-30T10:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506521210",
+   "role": "Content Creator",
+   "company": "Felaufee",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Content & Social Media",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T10:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506521210/",
+     "publishedAt": "2026-12-30T10:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506522020",
+   "role": "Client Relationship Manager",
+   "company": "Samando",
+   "location": "Desa Menganti, Jawa Timur",
+   "workType": null,
+   "category": "Customer Relations",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T09:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506522020/",
+     "publishedAt": "2026-12-30T09:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4481105377",
+   "role": "Surabaya - Investment Wealth Manager",
+   "company": "Manulife",
+   "location": "Surabaya, Jawa Timur",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T09:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4481105377/",
+     "publishedAt": "2026-12-30T09:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4499847937",
+   "role": "Strategic Partner Sales Manager",
+   "company": "Dynatrace",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T09:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4499847937/",
+     "publishedAt": "2026-12-30T09:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4507346820",
+   "role": "Enterprise Client Relations (East Java)",
+   "company": "PT Link Net Tbk",
+   "location": "Surabaya, Jawa Timur",
+   "workType": null,
+   "category": "Customer Relations",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T08:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4507346820/",
+     "publishedAt": "2026-12-30T08:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506298715",
+   "role": "Paid Intern",
+   "company": "inticreative",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Internship",
+   "category": "Internship",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T08:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506298715/",
+     "publishedAt": "2026-12-30T08:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506511212",
+   "role": "Telemarketer",
+   "company": "Loanify Singapore",
+   "location": "South Sumatra",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T08:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506511212/",
+     "publishedAt": "2026-12-30T08:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4507348577",
+   "role": "Sales Executive - Surabaya",
+   "company": "Shipco Transport",
+   "location": "Surabaya, Jawa Timur",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T07:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4507348577/",
+     "publishedAt": "2026-12-30T07:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "instagram-DhkArsZyy-0",
+   "role": "Admin",
+   "company": "PT Kayuan Infarm Indonesia Wg",
+   "location": "Surabaya",
+   "workType": null,
+   "category": "Administration",
+   "qualifications": [],
+   "education": "SMA/SMK",
+   "experience": "1+ tahun",
+   "salary": null,
+   "publishedAt": "2026-12-30T06:29:23Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": "hrd@infarmco.id",
+   "sources": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/DhkArsZyy-0/",
+     "publishedAt": "2026-12-30T06:29:23Z"
+    }
+   ],
+   "text": "LOWONGAN KERJA SURABAYA\n•\nBagi kalian yang sudah memenuhi kualifikasi silakan bisa langsung apply aja ke cp tertera atau ke lokasi yang tercantum di poster ya guys, good luck 🤗\n. \nPastikan tidak ada pemungutan dalam proses rekrutmen ya guys! 🥰\n- \n#lokersurabaya #surabaya  #infosurabaya #loker #infolokersurabaya",
+   "posterText": "infa rm.id p\nareer “A\nWe're Hiring\nAdmin Inbound Gudang\nrE 9 Surabaya\nKualifikasi\n+ Pendidikan minimal SMA/SMK atau apie Aa\n+ Memiliki pengalaman minimal 1tahun di bidang\nadministrasi warehouse atau inbound warehouse,\nkhususnya industri retail, distribusi, atau e-commerce.\n- Mampu mengoperasikan Microsoft Excel atau Google\nSheets minimal tingkat intermediate.\n+ Memahami proses penerimaan barang, pengecekan PO,\nsurat jalan, serta pengelolaan SKU dan stok barang.\n+ Memilikikemampuan administrasi, pengolahan data, dan\nketelitian yang baik.\nTugas & Tanggung Jawab\n- Memeriksa kelengkapan dokumen penerimaan barang (PO\ndan surat jalan).\n- Memastikan kesesuaian fisik barang dengan dokumen\n(SKU, kuantitas, dan satuan).\n+ Melakukan input, pengecekan dan rekonsiliasi data\npensriniasn barang.\n+ Mengidentifikasi serta melaporkan selisih jumlah, kesalahan\nSKU, dan kerusakan Parang.\n. Mashpee dokumenta",
+   "fromPoster": true,
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4507337948",
+   "role": "Key Account Surabaya",
+   "company": "EssilorLuxottica",
+   "location": "Surabaya, Jawa Timur",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T05:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4507337948/",
+     "publishedAt": "2026-12-30T05:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4507353128",
+   "role": "Data Scientist, Pricing and Residual Value (Remote)",
+   "company": "Cinch",
+   "location": "Jakarta, Remote",
+   "workType": "Remote",
+   "category": "Business Analyst",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T05:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4507353128/",
+     "publishedAt": "2026-12-30T05:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506502113",
+   "role": "Global Affiliate Manager (APAC)",
+   "company": "Binance",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T05:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506502113/",
+     "publishedAt": "2026-12-30T05:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4507353105",
+   "role": "Service Delivery Representative (English Speaker)",
+   "company": "Hidden Gems Talent",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T05:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4507353105/",
+     "publishedAt": "2026-12-30T05:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "instagram-DhjzFY0AFCd",
+   "role": "Sales",
+   "company": null,
+   "location": "Surabaya",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": "SMA/SMK",
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T04:30:32Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": "hr@thebodytale.com",
+   "sources": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/DhjzFY0AFCd/",
+     "publishedAt": "2026-12-30T04:30:32Z"
+    }
+   ],
+   "text": "LOWONGAN KERJA SURABAYA\n•\nBagi kalian yang sudah memenuhi kualifikasi silakan bisa langsung apply aja ke cp tertera atau ke lokasi yang tercantum di poster ya guys, good luck 🤗\n. \nPastikan tidak ada pemungutan dalam proses rekrutmen ya guys! 🥰\n- \n#lokersurabaya #surabaya  #infosurabaya #loker #infolokersurabaya",
+   "posterText": "The Body Tale Sales Assistant\nHIRING!\nQualifications\n\" Pakuwon Surabaya\ne Pendidikan minimal SMA/SMK, usia maksimal\n27 tahun.\ne Ramah, komunikatif, percaya diri,\nberpenampilan menarik dan bertanggung\njawab.\n» Tertarik dengan dunia fragrance, beauty, dan\nretail.\n» Bersedia bekerja shift, termasuk akhir pekan.\n* Pengalaman retail diutamakan, fresh graduate\ndipersilakan melamar.\nHow to Apply\nKirim CV kamu ke hr@thebodytale.com\nSubject : Sales Assistant Surabaya - Nama lengkap",
+   "fromPoster": true,
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4505328966",
+   "role": "FY28 – Assurance Remote Team Member – Associate – Placement Yogyakarta Office",
+   "company": "PwC",
+   "location": "Yogyakarta, Remote",
+   "workType": "Remote",
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T04:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4505328966/",
+     "publishedAt": "2026-12-30T04:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "instagram-DhjqpgzA136",
+   "role": "Crew",
+   "company": null,
+   "location": "Surabaya",
+   "workType": "Full-time",
+   "category": "Other",
+   "qualifications": [],
+   "education": "SMK",
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T03:16:50Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": "demiereatnstay@gmail.com",
+   "sources": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/DhjqpgzA136/",
+     "publishedAt": "2026-12-30T03:16:50Z"
+    }
+   ],
+   "text": "LOWONGAN KERJA SURABAYA\n•\nBagi kalian yang sudah memenuhi kualifikasi silakan bisa langsung apply aja ke cp tertera atau ke lokasi yang tercantum di poster ya guys, good luck 🤗\n. \nPastikan tidak ada pemungutan dalam proses rekrutmen ya guys! 🥰\n- \n#lokersurabaya #surabaya  #infosurabaya #loker #infolokersurabaya",
+   "posterText": "| WE ARE HIRING!\nAW KITCHEN | SERVER\nng “REQUIREMENTS:\nno |e Laki-Laki / Perempuan\nIL / * Minimal SMK Tata Boga / fresh graduate (cara\nmemasak dan keamanan dapur) / Diutamakan\nI} berpengalaman (kitchen)\n_.. “ Fresh graduate / berpengalaman (server)\n) : * Tidak sedang kuliah\n* Full time (bekerja 8 jam dalam shift)\nrasul AD =X) * Disiplin, kreatif, inisiatif dan solutif\nhigh 1) 1 * Memiliki pola pikir terbuka, mampu menerima\nha masukan, serta bersedia belajar dan berkembang\n| Oy | * Mampu berinteraksi dan berbahasa yang baik\nfr, CO gi: dengan customer\nE, De Mion iE Please send your resume to: Email : demiereatnstay@gmail.com\n1@ DE MIER EAT AND STAY | Jl. Jambi 35, Surabaya\n‘ &— COFFEE SERVICE CREW\nJ REQUIREMENTS:\nAR 1 e Laki-Laki / Perempuan\n( * Fresh graduate / berpengalaman (crew -\nmembuat dan mengantar pesanan)\nLAWN » Tidak sedang kuliah\nN 7 AV « Full time (bekerja 8 jam dalam shift)\nIN",
+   "fromPoster": true,
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506268997",
+   "role": "Sales Executive - Domestic",
+   "company": "Intan Chemical Group",
+   "location": "Gresik, Jawa Timur",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T02:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506268997/",
+     "publishedAt": "2026-12-30T02:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "instagram-DhjhMGigkQT",
+   "role": "Helper / Baker",
+   "company": null,
+   "location": "Surabaya",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T01:54:10Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": "hiring.bice@gmail.com",
+   "sources": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/DhjhMGigkQT/",
+     "publishedAt": "2026-12-30T01:54:10Z"
+    }
+   ],
+   "text": "LOWONGAN KERJA SURABAYA\n•\nBagi kalian yang sudah memenuhi kualifikasi silakan bisa langsung apply aja ke cp tertera atau ke lokasi yang tercantum di poster ya guys, good luck 🤗\n. \nPastikan tidak ada pemungutan dalam proses rekrutmen ya guys! 🥰\n- \n#lokersurabaya #surabaya  #infosurabaya #loker #infolokersurabaya",
+   "posterText": "Baker &\nBakery Helper Bick A.\nTanggung Jawab Utama:\n1. Membantu proses produksi roti dari persiapan\nbahan, pengadonan, hingga baking sesuai SOP\n2. Menjaga kebersihan area kerja dan peralatan dapur \"am\n(food safety & hygiene) Pa :\n3: Membantu pengecekan stok bahan baku dan —\n.—. melaporkan kebutuhan restock 17 A\nKualifikasi: | a A\n1. Pengalaman di bidang bakery menjadi nilai plus\n2. Teliti, disiplin waktu, dan mampu bekerja dalam tim\n3. Mampu bekerja dengan standar kebersihan tinggi\n4. Bersedia bekerja sesuai jadwal produksi (termasuk\nweekend bila diperlukan)\n5. Domisili Surabaya atau sekitarnya\nsetiap pelamar kirim cv dan pas foto terbaru ke email:\nhiring.bice@gmail.com dengan subject sesuai pr\nyang di lamar » misal: \"Bakery Helper - (na\nisl",
+   "fromPoster": true,
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
   {
    "id": "linkedin-4507323347",
    "role": "Wine Consultant Club Med Ria Bintan",
@@ -536,35 +1759,6 @@
     {
      "platform": "LinkedIn",
      "url": "https://www.linkedin.com/jobs/view/4504652387/",
-     "publishedAt": "2026-12-29T10:00:00Z"
-    }
-   ],
-   "text": "",
-   "closed": null,
-   "checkedAt": null,
-   "foundAt": "2026-12-30T00:19:44.208Z",
-   "status": "Belum Terverifikasi",
-   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
-  },
-  {
-   "id": "linkedin-4506675853",
-   "role": "Sales Manager",
-   "company": "ArkTalents",
-   "location": "Indonesia",
-   "workType": null,
-   "category": "Sales & Retail",
-   "qualifications": [],
-   "education": null,
-   "experience": null,
-   "salary": null,
-   "publishedAt": "2026-12-29T10:00:00Z",
-   "deadline": null,
-   "applyUrl": null,
-   "applyEmail": null,
-   "sources": [
-    {
-     "platform": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4506675853/",
      "publishedAt": "2026-12-29T10:00:00Z"
     }
    ],
@@ -1333,6 +2527,11 @@
      "platform": "LinkedIn",
      "url": "https://www.linkedin.com/jobs/view/4505571537/",
      "publishedAt": "2026-12-28T00:00:00Z"
+    },
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4505582118/",
+     "publishedAt": "2026-12-28T00:00:00Z"
     }
    ],
    "text": "",
@@ -1952,6 +3151,35 @@
    "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
   },
   {
+   "id": "linkedin-4505575809",
+   "role": "Quantitative Developer - Statistics & Research | Remote | Full-time",
+   "company": "Acumen Strategy",
+   "location": "Indonesia, Remote",
+   "workType": "Full-time",
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-28T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4505575809/",
+     "publishedAt": "2026-12-28T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
    "id": "threads-Dhcx-GUGS2Y",
    "role": "Admin Gudang Ekspedisi",
    "company": null,
@@ -2452,6 +3680,11 @@
     {
      "platform": "LinkedIn",
      "url": "https://www.linkedin.com/jobs/view/4504248001/",
+     "publishedAt": "2026-12-25T00:00:00Z"
+    },
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4504237384/",
      "publishedAt": "2026-12-25T00:00:00Z"
     }
    ],
@@ -3088,6 +4321,35 @@
    "foundAt": "2026-12-30T00:19:44.208Z",
    "status": "Aktif",
    "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
+  },
+  {
+   "id": "linkedin-4497398950",
+   "role": "Solution Architect Cyber Security",
+   "company": "Logicalis Asia Pacific",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-25T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4497398950/",
+     "publishedAt": "2026-12-25T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
   },
   {
    "id": "instagram-DhVWM2cB1cj",
@@ -3932,6 +5194,64 @@
    "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
   },
   {
+   "id": "linkedin-4492057439",
+   "role": "Sampoerna Internship Program - Finance Intern",
+   "company": "PT HM Sampoerna Tbk.",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Full-time",
+   "category": "Finance",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-24T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492057439/",
+     "publishedAt": "2026-12-24T00:00:00Z"
+    }
+   ],
+   "text": "Finance Intern - Fixed Assets Physical Count\n\nLocation: Surabaya, Indonesia\n\nWorking Pattern: Onsite\n\nExpected Join Date: March 2027\n\nAt PMI, we’ve chosen to do something incredible. We’ve transformed our business and are building our future on one clear purpose—to deliver a smoke-free future.\n\nWith huge change comes huge opportunity. So, wherever you join us, you’ll enjoy the freedom to dream up and deliver better, brighter solutions and the space to move your career forward in endlessly different directions.\n\nJoin the GBS Fixed Asset & Capex Team for a six-month internship supporting the 2027 physical count of fixed and leased assets across multiple entities and locations in Indonesia. You will also assist with an improvement project exploring opportunities to simplify, automate, and enhance the physical count process.\n\nImpact You’ll Own\n\nSupport the completion of planned physical counts in line with the approved scope and sampling approach.\nAssist the team in maintaining accurate and complete asset-count documentation.\nHelp identify opportunities to reduce manual work and improve process efficiency.\nSupport the development of practical improvements using VBA macros, automation, or potential AI solutions.\n\nWhat You’ll Do\n\nSupport physical counts of fixed and leased assets at assigned locations.\nAssist with validating asset information against available records.\nDocument count results and support follow-up on identified differences.\nSupport the preparation of data and eviden",
+   "closed": false,
+   "checkedAt": "2026-12-30T23:50:22.320Z",
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
+  },
+  {
+   "id": "linkedin-4487878080",
+   "role": "Senior/Staff/Principal Engineer",
+   "company": "Canonical",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-24T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4487878080/",
+     "publishedAt": "2026-12-24T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
    "id": "threads-DhTRitpkjeq",
    "role": "Admin Marketplace",
    "company": "CV ARUNIKA PANGAN SEJAHTERA",
@@ -4742,6 +6062,36 @@
    "closed": null,
    "checkedAt": null,
    "foundAt": "2026-12-30T00:19:44.208Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "tiktok-7719454948425059590",
+   "role": "Finance",
+   "company": "PT SPIL",
+   "location": null,
+   "workType": null,
+   "category": "Finance",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-15T09:08:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@spil.university/video/7719454948425059590",
+     "publishedAt": "2026-12-15T09:08:00Z"
+    }
+   ],
+   "text": "Info loker terbaru PT SPIL di bulan Desember! Terbuka untuk teman teman jurusan Finance, Teknik dan Semua jurusan! Daftar sekarang sebelum lowongannya terisi, jangan lupa Follow agar dapat info lebih lanjut #lokersurabayapusat  #lokershipping  #lokerdesember  #lokerjakartapusat",
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-30T23:50:22.320Z",
    "status": "Belum Terverifikasi",
    "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
   },
