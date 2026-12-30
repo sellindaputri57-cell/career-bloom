@@ -1,0 +1,15 @@
+{
+  "name": "career-bloom",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "cari": "node scripts/cari-loker.mjs",
+    "bungkus": "node scripts/satu-file.mjs", "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "tesseract.js": "^7.0.0"
+  }
+}
