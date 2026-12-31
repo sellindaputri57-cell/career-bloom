@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-30T23:50:22.320Z",
- "addedLastRun": 44,
+ "updatedAt": "2026-12-31T23:49:38.418Z",
+ "addedLastRun": 33,
  "report": {
   "Instagram": {
    "permintaan": 4,
    "dibaca": 48,
-   "lowongan": 13,
+   "lowongan": 14,
    "masalah": []
   },
   "Threads": {
@@ -22,26 +22,771 @@
   },
   "TikTok": {
    "permintaan": 1,
-   "dibaca": 30,
-   "lowongan": 2,
+   "dibaca": 29,
+   "lowongan": 1,
    "masalah": []
   },
   "LinkedIn": {
    "permintaan": 14,
    "dibaca": 181,
-   "lowongan": 132,
+   "lowongan": 145,
    "masalah": []
-  },
-  "OCR": {
-   "permintaan": 0,
-   "dibaca": 0,
-   "lowongan": 0,
-   "masalah": [
-    "fetch failed"
-   ]
   }
  },
  "jobs": [
+  {
+   "id": "linkedin-4507828956",
+   "role": "Part Time Pengajar PKN Gresik",
+   "company": "Ruangguru",
+   "location": "Gresik, Jawa Timur",
+   "workType": "Part-time",
+   "category": "Other",
+   "qualifications": [],
+   "education": "S1",
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T21:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4507828956/",
+     "publishedAt": "2026-12-31T21:00:00Z"
+    }
+   ],
+   "text": "Akademia merupakan wadah bagi para guru untuk meningkatkan potensi dirinya dan berkolaborasi bersama dalam memajukan pendidikan di Indonesia.\n\nDescription\n\nMengajar siswa di kelas (jam kerja fleksibel)Memantau progress belajar siswaMengikuti program coaching & training wajib\n\nMinimum Qualifications\n\nLulusan S1 atau sedang berkuliah (minimal semester 5) sesuai jurusan yang dipilihMemiliki pengalaman mengajar SMA/UTBK/Tes SkolastikSenang berinisiatif dan mencoba hal baru dalam mengajarMemahami Sistem Pendidikan standar NasionalBerdomisili di sekitar cabang Brain Academy CenterBersedia mengajar di sekolah mitra Ruangguru",
+   "closed": false,
+   "checkedAt": "2026-12-31T23:49:38.418Z",
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-31"
+  },
+  {
+   "id": "linkedin-4507808646",
+   "role": "Finance Intern",
+   "company": "Marriott International",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Internship",
+   "category": "Finance",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T17:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4507808646/",
+     "publishedAt": "2026-12-31T17:00:00Z"
+    }
+   ],
+   "text": "Additional Information\n\nJob Number26169412\n\nJob CategoryManagement Development Programs/Interns\n\nLocationJalan Embong Malang 85-89, Surabaya Jawa 60261, Indonesia VIEW ON MAP\n\nScheduleFull Time\n\nLocated Remotely?N\n\nPosition Type Non-Management\n\nBuild upon your classroom studies through our Hotel Internship Program opportunities. You will learn first-hand about a hotel's operations. Our Hotel Internship Program allows you to truly experience the industry from the ground up, where our founders and many of our leaders began. You will get immersed in Marriott's culture and business and find your true calling in the travel industry. Our internships are typically available in many different areas of the hotel. By gaining hands-on experience in the exciting world of hotel management, you�ll be better prepared to pursue opportunities post graduation. Here�s to exploring, kickstarting your dream career, and joining us on your journey!\n\nTo be considered for an internship, you must be a current college or university student. Want to join us? Apply now!\n\nMarriott International is the world�s largest hotel company, with more brands, more hotels and more opportunities for associates to grow and succeed. We believe a great career is a journey of discovery and exploration. So, we ask, where will your journey take you?\n\nmarriotthotelinternship\n\nAt Marriott International, we are dedicated to being an equal opportunity employer, welcoming all and providing access to opportunity. We actively fos",
+   "closed": false,
+   "checkedAt": "2026-12-31T23:49:38.418Z",
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-31"
+  },
+  {
+   "id": "linkedin-4500697727",
+   "role": "Dir, Channel Sales",
+   "company": "Epicor",
+   "location": "Pontianak, West Kalimantan",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T17:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4500697727/",
+     "publishedAt": "2026-12-31T17:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4483845230",
+   "role": "IT GRC Specialist (SDE 2)",
+   "company": "Kredivo Group",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T16:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4483845230/",
+     "publishedAt": "2026-12-31T16:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4498380749",
+   "role": "Indonesia Social Media Analyst",
+   "company": "OLIVER | The Brandtech Group",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Content & Social Media",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T14:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4498380749/",
+     "publishedAt": "2026-12-31T14:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506724452",
+   "role": "Senior Graphic Designer (Creative Agency)",
+   "company": "Caspian Digital Solutions",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Content & Social Media",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T13:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506724452/",
+     "publishedAt": "2026-12-31T13:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4492012595",
+   "role": "Guest Experience Expert (FDA)",
+   "company": "Marriott International",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Full-time",
+   "category": "Customer Relations",
+   "qualifications": [
+    "Education: High school diploma or G.E.D. equivalent.",
+    "Related Work Experience: No related work experience.",
+    "Supervisory Experience: No supervisory experience.",
+    "License or Certification: None"
+   ],
+   "education": "Diploma",
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T12:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492012595/",
+     "publishedAt": "2026-12-31T12:00:00Z"
+    }
+   ],
+   "text": "Additional Information\n\nJob Number26151019\n\nJob CategoryRooms & Guest Services Operations\n\nLocationJalan Embong Malang 85-89, Surabaya Jawa 60261, Indonesia VIEW ON MAP\n\nScheduleFull Time\n\nLocated Remotely?N\n\nPosition Type Non-Management\n\nPosition Summary\n\nOur jobs aren’t just about giving guests a smooth check-in and check-out. Instead, we want to build and experience that is memorable and unique. Our Guest Experience Experts take the initiative to deliver a wide range of services that guide guests through their entire stay. They are empowered to move about their space and do what needs to be done. Whether processing operational needs, addressing guest requests, completing reports, or sharing the highlights of the local area, the Guest Experience Expert makes transactions feel like part of the experience.\n\nNo matter what position you are in, there are a few things that are critical to success – creating a safe work place, following company policies and procedures, maintaining confidentiality, protecting company assets, upholding quality standards, and ensuring your uniform, personal appearance, and communications are professional. Guest Experience Experts will be on their feet and moving around (stand, sit, or walk for an extended time) and taking a hands-on approach to work (move, lift, carry, push, pull, and place objects weighing less than or equal to 10 pounds without assistance). Doing all these things well (and other reasonable job duties as requested) is critical for ",
+   "closed": false,
+   "checkedAt": "2026-12-31T23:49:38.418Z",
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-31"
+  },
+  {
+   "id": "linkedin-4482522046",
+   "role": "Frontliner (Offline Store)",
+   "company": "Laku6.com",
+   "location": "Surabaya dan sekitarnya",
+   "workType": "Contract",
+   "category": "Sales & Retail",
+   "qualifications": [
+    "Informasi Tambahan",
+    "By proceeding with your application, you are adhering to our PDPA policies. In case you are interested to know more, read about our Candidates Personal Data Privacy Statement."
+   ],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T12:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4482522046/",
+     "publishedAt": "2026-12-31T12:00:00Z"
+    }
+   ],
+   "text": "Carousell Group is the leading multi-category platform for secondhand in Greater Southeast Asia on a mission to make secondhand the first choice. Founded in August 2012 in Singapore, the Group has a leading presence in seven markets under the brands Carousell, Carousell Media Group, Cho Tot, Laku6, LuxLexicon, Mudah.my, OneShift, REFASH and Revo Financial, serving tens of millions of monthly active users. Carousell is backed by leading investors including Telenor Group, Rakuten Ventures, Naver, STIC Investments, 500 Global and Peak XV Partners (formerly known as Sequoia Capital India). Visit here for more information.\n\nLaku6 is the leading AI-first end-to-end electronics recommerce platform in Indonesia where our technology has helped over 500,000 users sell their gadgets directly for cash or via Trade-In with leading eCommerce Partners. Laku6 is part of Carousell Group, the leading multi-category platform for secondhand in Greater Southeast Asia on a mission to make secondhand the first choice. Founded in August 2012 in Singapore, the Group has a leading presence in seven markets under the brands Carousell, Carousell Media Group, Cho Tot, Laku6, LuxLexicon, Mudah.my, OneShift, REFASH and Revo Financial, serving tens of millions of monthly active users. Carousell is backed by leading investors including Telenor Group, Rakuten Ventures, Naver, STIC Investments, 500 Global and Peak XV Partners (formerly known as Sequoia Capital India).\n\nVisit www.laku6.com for more information.",
+   "closed": false,
+   "checkedAt": "2026-12-31T23:49:38.418Z",
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-31"
+  },
+  {
+   "id": "linkedin-4484936847",
+   "role": "Sales Director",
+   "company": "Integral Ad Science",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T12:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4484936847/",
+     "publishedAt": "2026-12-31T12:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4492019558",
+   "role": "Senior Database Consultant - PostgreSQL, Professional Services",
+   "company": "EDB",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T12:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492019558/",
+     "publishedAt": "2026-12-31T12:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4507589400",
+   "role": "At Your Service Agent - SUBJW",
+   "company": "Marriott International",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Full-time",
+   "category": "Other",
+   "qualifications": [
+    "Education: High school diploma or G.E.D. equivalent.",
+    "Related Work Experience: No related work experience.",
+    "Supervisory Experience: No supervisory experience.",
+    "License or Certification: None"
+   ],
+   "education": "Diploma",
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T11:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4507589400/",
+     "publishedAt": "2026-12-31T11:00:00Z"
+    }
+   ],
+   "text": "Additional Information\n\nJob Number26169387\n\nJob CategoryRooms & Guest Services Operations\n\nLocationJalan Embong Malang 85-89, Surabaya Jawa 60261, Indonesia VIEW ON MAP\n\nScheduleFull Time\n\nLocated Remotely?N\n\nPosition Type Non-Management\n\nPosition Summary\n\nAnswer, record, and process all guest requests, questions, or concerns via telephone, email, chat, and mobile communication devices. Operate telephone switchboard, process guest requests for wake-up calls, and connecting and directing calls to the appropriate extension. Receive, record, and relay messages accurately. Log all guest requests or issues into computer, contact appropriate individual or department (e.g., Bellperson, Housekeeping), and follow up with guest to ensure their request has been resolved to their satisfaction. Provide information to guests about room features, property amenities, and local areas of interest. May process room service orders, answer questions on menu selection and record transactions in point-of-sale system. Assist guests with accessing internet and guestroom entertainment.\n\nFollow all company policies and procedures; ensure uniform and personal appearance are clean and professional; maintain confidentiality of proprietary information; and protect company assets. Welcome and acknowledge all guests according to company standards, anticipate and address guests’ service needs, assist individuals with disabilities, and thank guests with genuine appreciation. Speak with others using clear and p",
+   "closed": false,
+   "checkedAt": "2026-12-31T23:49:38.418Z",
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-31"
+  },
+  {
+   "id": "linkedin-4506716326",
+   "role": "Corporate Strategy Analyst - Zurich Topas Life",
+   "company": "Zurich Insurance",
+   "location": "Jakarta Metropolitan Area",
+   "workType": null,
+   "category": "Business Analyst",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T11:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506716326/",
+     "publishedAt": "2026-12-31T11:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4484402520",
+   "role": "Senior Account Executive - Adtech",
+   "company": "RZR",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T11:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4484402520/",
+     "publishedAt": "2026-12-31T11:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4500612232",
+   "role": "Welcome & Service Coordinator (French Speaking, Club Med Bintan) Club Med Ria Bintan",
+   "company": "Club Med",
+   "location": "Surabaya dan sekitarnya",
+   "workType": "Contract",
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T10:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4500612232/",
+     "publishedAt": "2026-12-31T10:00:00Z"
+    }
+   ],
+   "text": "You are\n\nSociable, you know how to connect with our guests and build a trusting relationship. Helpful and attentive, finding the right solution for all our guests.\n\nYou will\n\nWelcome and inform clients with a personalized service Register arrivals and departures, manage the switchboard, keep information available for clients, cash invoices and controll deferred operations Be the key contact and organizer of events for clients of your nationality: meals, information conferences… Have excellent knowledge of the village in collaboration with various departments (housekeeping, laundry, restaurant) Develop the internal sales and ensure the invoicing of stays or meals coming from local sales Guarantee the service quality, the respect of Club Med’s hygiene and safety conditions, as well as the maintenance of Club Med property\n\nIn becoming a Welcome & Services Coordinator G.O, you will benefit from the infrastructures and activities offered by Club Med. And if you get the urge, you can even step on stage to show your talent!\n\nSo what are you waiting for? Pack your bags!\n\nAll our positions are open to people with disabilities.",
+   "closed": false,
+   "checkedAt": "2026-12-31T23:49:38.418Z",
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-31"
+  },
+  {
+   "id": "linkedin-4411431225",
+   "role": "Lifeguard (Club Med Bali) Club Med Bali",
+   "company": "Club Med",
+   "location": "Surabaya dan sekitarnya",
+   "workType": "Contract",
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T10:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4411431225/",
+     "publishedAt": "2026-12-31T10:00:00Z"
+    }
+   ],
+   "text": "What’s in it for you?\n\nChance to be part of a multicultural team from around the world Opportunity to grow fast professionally as a manager Opportunity to travel the world in exotic locations Discover new skills and talents Share a lifestyle with international guests\n\nYou will\n\nPerform lifeguard duties and ensure guest safety Organize with the land sport supervisor the monitoring of all pool areas in the resort according to company standards and procedures Coordinate work load and task distribution with the other lifeguards Update posting and signage information when needed Respect the standards of the resort in particular those on pool safety and hygiene Implement corrective actions when necessary Manage all materials and maintain in good condition Inform the land sport supervisor or the sports manager of any possible issues\n\nIn becoming a G.O Lifeguard, you will benefit from the infrastructures and activities offered by Club Med. And if you get the urge, you can even step on stage to show your talent!\n\nSo what are you waiting for? Pack your bags!\n\nAll our positions are open to people with disabilities.",
+   "closed": false,
+   "checkedAt": "2026-12-31T23:49:38.418Z",
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-31"
+  },
+  {
+   "id": "linkedin-4411432260",
+   "role": "Security Guard (Club Med Bali) Club Med Bali",
+   "company": "Club Med",
+   "location": "Surabaya dan sekitarnya",
+   "workType": "Contract",
+   "category": "Other",
+   "qualifications": [],
+   "education": "Diploma",
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T10:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4411432260/",
+     "publishedAt": "2026-12-31T10:00:00Z"
+    }
+   ],
+   "text": "As a Security Guard at Club Med Bali, you will be responsible for ensuring the safety and security of our guests, staff, and property within our vibrant resort environment. You will maintain a visible presence, respond to incidents, and uphold Club Med's high standards of guest experience while ensuring a secure and enjoyable stay for everyone.\n\nJob Responsibilities:**\n\nPatrol designated areas of the resort, including guest rooms, public spaces, facilities, and perimeter, to deter and detect unauthorized activities. Monitor surveillance equipment (CCTV, alarms) and respond promptly to any alerts or suspicious activities. Conduct regular inspections of fire safety equipment, emergency exits, and security systems, reporting any deficiencies. Respond to and investigate security incidents, including disturbances, theft, medical emergencies, and lost property, documenting findings accurately. Enforce resort policies and procedures to maintain order and ensure a safe environment for all guests and staff. Assist guests and staff with security-related concerns, providing helpful and professional assistance. Collaborate with other resort departments, including front desk, guest services, and management, to address security matters effectively. Control access points to restricted areas, verifying identification and ensuring only authorized personnel enter. Prepare detailed incident reports and daily logs of security activities and observations. Provide first aid and emergency assistanc",
+   "closed": false,
+   "checkedAt": "2026-12-31T23:49:38.418Z",
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-31"
+  },
+  {
+   "id": "instagram-Dhmst5fSbrm",
+   "role": "Waiter",
+   "company": null,
+   "location": "Surabaya",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": "SMA/SMK",
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T07:32:38Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/Dhmst5fSbrm/",
+     "publishedAt": "2026-12-31T07:32:38Z"
+    }
+   ],
+   "text": "LOWONGAN KERJA SURABAYA\n•\nBagi kalian yang sudah memenuhi kualifikasi silakan bisa langsung apply aja ke cp tertera atau ke lokasi yang tercantum di poster ya guys, good luck 🤗\n. \nPastikan tidak ada pemungutan dalam proses rekrutmen ya guys! 🥰\n- \n#lokersurabaya #surabaya  #infosurabaya #loker #infolokersurabaya",
+   "posterText": "AY. pi TEE EPA RE SHE\n©: Ananya TT Patissier & Chocolatier\n(Cakeshop & Dine In) Pe ax ES\nThe Harvest : iv,\nKualifikasi —— VE Ad 1\n+ Pria/Wanita BS A Lv\n+ Pendidikan minimal SMA/SMK. Fe | P/ 4\n+ Memiliki pengalaman kerja $£ (4 ik aa\nsebagai server atau waiter. K \\ £4 x 8\n+ Memiliki kemampuan komunikasi ; N =, 5\ndan pelayanan pelanggan yang an, 5 di as 35 oa -\nbaik. Rs Shei ony\nPRAT Yuk, bergabung\nay Hi bersama The Harvest!\nni & hi Kirim lamaran melalui:\nEl aan s.id/ig-serverharvest31",
+   "fromPoster": true,
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506595622",
+   "role": "Account Manager Surabaya",
+   "company": "PT Reycom Document Solusi",
+   "location": "Surabaya, Jawa Timur",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T06:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506595622/",
+     "publishedAt": "2026-12-31T06:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "instagram-DhmetgNsWT7",
+   "role": "Crew Outlet",
+   "company": "PT. Bintang Indo Jaya M",
+   "location": "Surabaya, Sidoarjo, Gresik",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": "SMA/SMK",
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T05:30:15Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": "reypermanats@gmail.com",
+   "sources": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/DhmetgNsWT7/",
+     "publishedAt": "2026-12-31T05:30:15Z"
+    }
+   ],
+   "text": "LOWONGAN KERJA SURABAYA\n•\nBagi kalian yang sudah memenuhi kualifikasi silakan bisa langsung apply aja ke cp tertera atau ke lokasi yang tercantum di poster ya guys, good luck 🤗\n. \nPastikan tidak ada pemungutan dalam proses rekrutmen ya guys! 🥰\n- \n#lokersurabaya #surabaya  #infosurabaya #loker #infolokersurabaya",
+   "posterText": "Rotiboy Jol | Sa\nBakeshoppe - Our Team:\none joey oT : < -\n/ Crew Outlet kode : CRO\nTHE $ S/N\n2 Kualifikasi : ls, ke or Rotiboy’\n¥ Pria / Wanita usia maksimal 22 tahun gi row 3\n¥ Lulusan SMA /SMK Sederajat 7” Gr: |\n¥ Supel, aktif dan mampu bekerja sbg tim So\n¥ Memiliki kendaraan L Bs\n¥ Disiplin dan Bertanggung jawab 41 Cae v Ne\n¥ Area penempatan di Surabaya, Sidoarjo, a E \\|\nGresik . ~ IB\n<7 j Surat L dorsi . 5\n/ sgp urat Lal 1 AG\nP Kirimkan CV dan : 3\nWw : Soda lambat 30 Januari 2027 ke: Ged\na P Tear\n©) reypermanats@gmail.com nd\nPT. Bintang Indo Jaya M\n& 031-8474570 | Q JI. Rungkut Industri 3 No.34B [2\nSurabaya er",
+   "fromPoster": true,
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4507567546",
+   "role": "Operations Officer",
+   "company": "Palladium: Make It Possible",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Operations",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T05:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4507567546/",
+     "publishedAt": "2026-12-31T05:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "instagram-DhmXN7wMRr-",
+   "role": "Kasir",
+   "company": null,
+   "location": "Surabaya",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": "SMA/SMK",
+   "experience": "1+ tahun",
+   "salary": null,
+   "publishedAt": "2026-12-31T04:24:46Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/DhmXN7wMRr-/",
+     "publishedAt": "2026-12-31T04:24:46Z"
+    }
+   ],
+   "text": "LOWONGAN KERJA SURABAYA\n•\nBagi kalian yang sudah memenuhi kualifikasi silakan bisa langsung apply aja ke cp tertera atau ke lokasi yang tercantum di poster ya guys, good luck 🤗\n. \nPastikan tidak ada pemungutan dalam proses rekrutmen ya guys! 🥰\n- \n#lokersurabaya #surabaya  #infosurabaya #loker #infolokersurabaya",
+   "posterText": "¢\\- EMADO’S Hiring Now! (5 0.)\nAo (noo)\n0) KASIR PD.\nWIYUNG SURABAYA\nJOB DESCRIPTION :\n« Melayani transaksi pembayaran pelanggan dengan cepat,\ntepat, dan ramah.\ne« Mengoperasikan mesin kasir/POS dan memastikan\npencatatan transaksi akurat.\n+ Menangani pembayaran tunai maupun non-tunai (EDC,\nORIS, e-wallet).\ne Memberikan informasi terkait menu, promo, dan program\nyang sedang berlangsung.\n* Menjaga kebersihan dan kerapihan area kasir serta uw.’\nmembuat laporan penjualan harian. .\nay Dibutunke” ~\nJOB REQUIREMENT : VA\n+ Wanita, Usia maksimal 27 tahun, Tinggi badan min. 155 cm\ne Pendidikan minimal SMA/SMK sederajat.\n* Memiliki pengalaman minimal 1 tahun di bidang kasir dan\npelayanan.\n.—..e Teliti, jujur, dan bertanggung jawab dalam mengelola\ntransaksi keuangan.\n* Mampu bekerja dalam tim maupun individu.\n+ Bersedia bekerja shift, termasuk akhir pekan dan hari\nlibur.\nLink Form: https://tinyurl.c",
+   "fromPoster": true,
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "instagram-DhmSzl2g5d9",
+   "role": "Picker",
+   "company": null,
+   "location": "Surabaya",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": "SMA/SMK",
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T03:46:13Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/DhmSzl2g5d9/",
+     "publishedAt": "2026-12-31T03:46:13Z"
+    }
+   ],
+   "text": "LOWONGAN KERJA SURABAYA\n•\nBagi kalian yang sudah memenuhi kualifikasi silakan bisa langsung apply aja ke cp tertera atau ke lokasi yang tercantum di poster ya guys, good luck 🤗\n. \nPastikan tidak ada pemungutan dalam proses rekrutmen ya guys! 🥰\n- \n#lokersurabaya #surabaya  #infosurabaya #loker #infolokersurabaya",
+   "posterText": "infarm.id p nn\ni Were Hiring\nDaily Worker Picker\nQ Keputih, Surabaya\nKualifikasi\n- Pendidikan minimal SMA/SMK atau\nsederajat.\n- Memiliki pengalaman minimal 6 Bulan\nsebagai picker, khususnya industri retail,\ndistribusi, atau e-commerce.\n- Dapat bekerja dan bergabung secepatnya\n- Diutamakan yang berdomisili di Surabaya\ndan Sekitarnya\nBerminat ?\nSilahkan kirim CV anda ke\nNe 4 WhatsApp kami di :\nNN Maa",
+   "fromPoster": true,
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "instagram-DhmEyH6MdrX",
+   "role": "Sales",
+   "company": null,
+   "location": "Surabaya",
+   "workType": "Contract",
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": "SMA/SMK",
+   "experience": null,
+   "salary": "Rp 3.",
+   "publishedAt": "2026-12-31T01:43:41Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/DhmEyH6MdrX/",
+     "publishedAt": "2026-12-31T01:43:41Z"
+    }
+   ],
+   "text": "LOWONGAN KERJA SURABAYA\n•\nBagi kalian yang sudah memenuhi kualifikasi silakan bisa langsung apply aja ke cp tertera atau ke lokasi yang tercantum di poster ya guys, good luck 🤗\n. \nPastikan tidak ada pemungutan dalam proses rekrutmen ya guys! 🥰\n- \n#lokersurabaya #surabaya  #infosurabaya #loker #infolokersurabaya",
+   "posterText": "W)NSC/inance N55\nKREDIT SEPEDA MOTOR DAN MOBIL NUSANTARA SAKTI GROUP\n. SALES PENJUALAN MO1 OR i\n* KUALIFIKASI\n1. Pendidikan minimal SMA/SMK/sederajat\n2. Berpengalaman di bidang sales atau marketing otomotif lebih disukai dia\nRp 3. Memiliki komunikasi dan kemampuan negosiasi yang baik serta terbiasa\nN bekerja dengan target\n; * TANGGUNG JAWAB 5\n. 1.Mencari dan menawarkan penjualan motor Honda kepada konsumen 4\n2 .Menjelaskan produk, promo, dan program pembiayaan\n3. Melakukan follow up dan menjaga hubungan baik dengan pelanggan\n- 4 .Menijalin kerja sama dengan relasi dan mitra penjualan [=] 1 = [=] JB\n* 5.Membuat laporan aktivitas dan pencapaian penjualan =\" TJ [4 1\nba 6 . Berkoordinasi dengan tim marketing dan kredit rt Li ~ NT HF id\nBN 7.Mengikuti briefing dan pelatihan kerja secara rutin pe i bs =| oly\nBENEFIT na Ta Pr\n1. Gaji kompetitif + kesempatan kontrak kerja jika target 3 bulan ter",
+   "fromPoster": true,
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4505706603",
+   "role": "Technical Baker",
+   "company": "PT. Selaras Husada",
+   "location": "Surabaya dan sekitarnya",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T01:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4505706603/",
+     "publishedAt": "2026-12-31T01:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506590309",
+   "role": "Technical Sales – End User Specialist (Eastern Java & Bali Nusra)",
+   "company": "Stanley Black & Decker, Inc.",
+   "location": "Surabaya, Jawa Timur",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T01:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506590309/",
+     "publishedAt": "2026-12-31T01:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
   {
    "id": "linkedin-4505700663",
    "role": "Logistics Staff",
@@ -477,8 +1222,8 @@
    "closed": null,
    "checkedAt": null,
    "foundAt": "2026-12-30T23:50:22.320Z",
-   "status": "Belum Terverifikasi",
-   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+   "status": "Kedaluwarsa",
+   "statusNote": "Deadline 2026-12-31 sudah lewat"
   },
   {
    "id": "linkedin-4506675853",
@@ -1312,6 +2057,122 @@
    "closed": null,
    "checkedAt": null,
    "foundAt": "2026-12-30T00:19:44.208Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4507361358",
+   "role": "Food Cart Service Crew (Pramuniaga) — Surabaya",
+   "company": "PT. Rajo Gadang Nusantara",
+   "location": "Surabaya, Jawa Timur",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4507361358/",
+     "publishedAt": "2026-12-30T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4475886530",
+   "role": "Infrastructure Engineer - on WiFi and Global VPN",
+   "company": "Thales",
+   "location": "Gambir, Jakarta",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4475886530/",
+     "publishedAt": "2026-12-30T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4409273833",
+   "role": "Network Technical Architect",
+   "company": "NTT DATA, Inc.",
+   "location": "Jakarta Metropolitan Area",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4409273833/",
+     "publishedAt": "2026-12-30T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4500272435",
+   "role": "Geotechnical Engineer",
+   "company": "Aurecon",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-30T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4500272435/",
+     "publishedAt": "2026-12-30T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
    "status": "Belum Terverifikasi",
    "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
   },
@@ -2382,6 +3243,35 @@
    "statusNote": "Sumber masih membuka lamaran saat dicek 2026-12-30"
   },
   {
+   "id": "linkedin-4402921980",
+   "role": "Operator Electric Rubber-Tired Gantry (RTG)",
+   "company": "Meratus Group",
+   "location": "Surabaya dan sekitarnya",
+   "workType": null,
+   "category": "Operations",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-29T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4402921980/",
+     "publishedAt": "2026-12-29T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
    "id": "facebook-1089993077441378",
    "role": "English Teacher / Math Teacher",
    "company": null,
@@ -3180,6 +4070,64 @@
    "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
   },
   {
+   "id": "linkedin-4505024879",
+   "role": "Security Engineer",
+   "company": "WRS Health",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-28T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4505024879/",
+     "publishedAt": "2026-12-28T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4505559519",
+   "role": "Digital Ads Senior Associate",
+   "company": "Tentang Anak",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Digital Marketing",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-28T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4505559519/",
+     "publishedAt": "2026-12-28T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
    "id": "threads-Dhcx-GUGS2Y",
    "role": "Admin Gudang Ekspedisi",
    "company": null,
@@ -3568,6 +4516,35 @@
    "closed": null,
    "checkedAt": null,
    "foundAt": "2026-12-30T00:19:44.208Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4482828665",
+   "role": "Marketing Analyst",
+   "company": "Tripledot Studios",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Digital Marketing",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-26T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4482828665/",
+     "publishedAt": "2026-12-26T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2026-12-31T23:49:38.418Z",
    "status": "Belum Terverifikasi",
    "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
   },
