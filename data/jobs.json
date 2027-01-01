@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T23:49:38.418Z",
- "addedLastRun": 33,
+ "updatedAt": "2027-01-01T23:48:41.706Z",
+ "addedLastRun": 28,
  "report": {
   "Instagram": {
    "permintaan": 4,
@@ -10,30 +10,636 @@
   },
   "Threads": {
    "permintaan": 2,
-   "dibaca": 39,
-   "lowongan": 0,
+   "dibaca": 40,
+   "lowongan": 5,
    "masalah": []
   },
   "Facebook": {
    "permintaan": 2,
    "dibaca": 11,
-   "lowongan": 3,
+   "lowongan": 2,
    "masalah": []
   },
   "TikTok": {
    "permintaan": 1,
-   "dibaca": 29,
-   "lowongan": 1,
+   "dibaca": 30,
+   "lowongan": 0,
    "masalah": []
   },
   "LinkedIn": {
    "permintaan": 14,
-   "dibaca": 181,
-   "lowongan": 145,
+   "dibaca": 161,
+   "lowongan": 122,
    "masalah": []
   }
  },
  "jobs": [
+  {
+   "id": "threads-Dhq9lU7mdza",
+   "role": "Administrasi / Host Live",
+   "company": null,
+   "location": "Surabaya, Sidoarjo, Gresik",
+   "workType": null,
+   "category": "Content & Social Media",
+   "qualifications": [
+    "Stay tune on untuk seputar info loker khusus wilayah Sidoarjo",
+    "Surabaya",
+    "Gresik 🏻",
+    "HATI HATI PENIPUAN"
+   ],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2027-01-01T23:24:47Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": "widurabike@gmail.com",
+   "sources": [
+    {
+     "platform": "Threads",
+     "url": "https://www.threads.com/@golekgawe_id/post/Dhq9lU7mdza",
+     "publishedAt": "2027-01-01T23:16:56Z"
+    },
+    {
+     "platform": "Threads",
+     "url": "https://www.threads.com/@infogolekgawe/post/Dhq-e3SH_Gh",
+     "publishedAt": "2027-01-01T23:24:47Z"
+    }
+   ],
+   "text": "💚UPDATE LOKER HARI INI💚\nSilahkan melamar bagi yang merasa sesuai dengan kualifikasi\n\nStay tune on @golekgawe_id @infogolekgawe untuk seputar info loker khusus wilayah Sidoarjo - Surabaya - Gresik🙌🏻\n\n⚠️HATI HATI PENIPUAN⚠️\n\n#lokersidoarjo #infolokersurabaya #infolokersidoarjo #lokersurabayasidoarjogresik #infolokergresik",
+   "posterText": "GOLEKGAWE.ID\nWidura bike\nr= | staffadmin\nTugas dan tanggung Jawab\ne Wanita maks usia 35 tahun e Input & kelola data stok barang\n* Bisa sedikit Menguasai Ms. Office masuk/keluar\n(Excel, Word) e handle customer E- Commerce\ne Teliti, rapi, & memiliki komunikasi e catat penjualan offline & Online\nyang baik e Bisa jadi host live (Nilai Plus)\ne Komunikatif & mampu bekerja e Memastikan alur barang di gudang\ndalam tim tertib & terkontrol\ne Bersedia masuk di tanggal merah\ne mampu kerja target\ne Berpengalaman di bidang\nadministrasi lebih diutamakan\ne Berpenampilan menarik\nInformasi lebih lengkap\n: : . dapat menghubungi di:\nDX) widurabike@gmail.com [nomor ada di postingan asli]\n© Jl. Ngagel Tirto Il No.42 Surabaya",
+   "fromPoster": true,
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4500130428",
+   "role": "Account Manager",
+   "company": "Agoda",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2027-01-01T18:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4500130428/",
+     "publishedAt": "2027-01-01T18:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4500130714",
+   "role": "Customer Relationship Management",
+   "company": "Brink’s Inc",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Full-time",
+   "category": "Customer Relations",
+   "qualifications": [],
+   "education": "S1",
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2027-01-01T15:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4500130714/",
+     "publishedAt": "2027-01-01T15:00:00Z"
+    }
+   ],
+   "text": "Role Summary The Key Account Specialist I is an entry-level account management role supporting relationship management, account retention, and revenue growth within an assigned portfolio. Builds customer knowledge while maintaining accurate pipeline and account records and supporting day-to-day customer follow-up. Typical work includes prospect and account outreach, CRM updates, customer meeting preparation, issue follow-up, and support for proposals, renewals, and account reviews. Key Responsibilities\n\nBuild and maintain strong relationships with assigned customers through regular outreach, meeting preparation, and responsive follow-up. Develop and maintain account plans, CRM records, opportunity tracking, and action logs so growth activity and customer commitments remain visible and current. Understand customer needs, operating issues, and growth opportunities and position Brink’s solutions using data, insights, and service knowledge. Coordinate with Operations, Customer Service, Finance, and other teams to resolve issues, support renewals, and deliver on customer commitments. Support pricing, proposals, renewals, quarterly business reviews, and contract-related activity within approved commercial and pricing guidelines. Required Experience Foundational experience, internship, or academic/project exposure in sales, account management, business development, or customer-facing commercial work. Comfort using CRM tools, spreadsheets, and standard business software to track cust",
+   "closed": false,
+   "checkedAt": "2027-01-01T23:48:41.706Z",
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2027-01-01"
+  },
+  {
+   "id": "linkedin-4459674913",
+   "role": "IT Support - Surabaya (Project-Based)",
+   "company": "Meratus Group",
+   "location": "Surabaya dan sekitarnya",
+   "workType": "Full-time",
+   "category": "Other",
+   "qualifications": [
+    "Education: Bachelor's Degree (S1) in Information Technology, Computer Science, Computer Engineering, or a related field.",
+    "Experience: Fresh graduates to 2 years of relevant experience in IT Support, Helpdesk, or Systems Administration.",
+    "Technical Skills:Proficiency in troubleshooting Windows OS, basic networking protocols, and standard corporate software suites.",
+    "Hands-on experience with hardware installation, configuration, and IT asset management databases.",
+    "Soft Skills: Excellent problem-solving skills, strong service orientation, clear communication, and meticulous attention to detail."
+   ],
+   "education": "S1",
+   "experience": "2+ tahun",
+   "salary": null,
+   "publishedAt": "2027-01-01T14:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4459674913/",
+     "publishedAt": "2027-01-01T14:00:00Z"
+    }
+   ],
+   "text": "About The Job IT Support - Surabaya (Project-Based)\n\nMeratus Group is a leading integrated maritime and logistics operator in Indonesia, pioneering innovative solutions that drive efficiency and sustainability in the industry. With a rich history dating back to 1957, Meratus has evolved into a powerhouse, operating over 45 shipping routes, a fleet of 100 vessels, and a network of container terminals and logistics centers.\n\nAt Meratus, we are committed to digitalization, innovation, and transformation, ensuring seamless logistics and maritime services across Indonesia and Southeast Asia. Our customer-centric approach and agile operations empower businesses to navigate complex supply chain challenges with confidence.\n\nWe take pride in fostering a dynamic and inclusive workplace, where talented professionals can thrive and contribute to shaping the future of maritime logistics. Join us and be part of a team that is redefining industry standards while making a meaningful impact on global trade and sustainability.\n\nPosition Overview : ﻿We are looking for a proactive IT Assurance & Support Engineer to join our growing team. In this role, you will be responsible for maintaining our core IT systems, hardware, software, and networks to ensure smooth daily operations across all business functions.\n\nResponsibilities\n\nUser Support & Troubleshooting: Provide timely direct and remote technical support, resolving hardware, software, network, and application issues to maintain high user sati",
+   "closed": false,
+   "checkedAt": "2027-01-01T23:48:41.706Z",
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2027-01-01"
+  },
+  {
+   "id": "linkedin-4499773310",
+   "role": "FLM",
+   "company": "Brink’s Inc",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Full-time",
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": "1–3 tahun",
+   "salary": null,
+   "publishedAt": "2027-01-01T14:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4499773310/",
+     "publishedAt": "2027-01-01T14:00:00Z"
+    }
+   ],
+   "text": "Job Profile Details: Nonunion | Salary | Overtime Eligible Role Summary The Outside Operations Technician II provides technical support for ATM and related field equipment, applying working knowledge to complete assigned service work and solve routine technical problems within standards. Supports equipment uptime and service quality through disciplined field execution. Typical work includes installation, repair, preventive maintenance, testing, service documentation, and field parts management. Key Responsibilities\n\nInstall, repair, and maintain ATM or related field equipment at customer or branch sites, including hardware, software, peripherals, or signage as applicable. Diagnose routine equipment issues, perform preventive maintenance, replace faulty components, and test equipment to confirm operational readiness. Document service activity, work orders, parts usage, and equipment status accurately in field service systems. Manage service parts, tools, and vehicle stock and maintain readiness for dispatched service calls. Travel between service locations and provide timely, professional support while escalating complex technical issues appropriately. Required Experience 1–3 years of experience in ATM servicing, electronics repair, field service, or related technical work. Experience troubleshooting mechanical, electrical, software, or peripheral issues and documenting service work. Valid driver’s license and ability to travel to service locations as required. Education Secon",
+   "closed": false,
+   "checkedAt": "2027-01-01T23:48:41.706Z",
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2027-01-01"
+  },
+  {
+   "id": "instagram-Dhp3VnCuQb1",
+   "role": "Sales",
+   "company": null,
+   "location": "Surabaya",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2027-01-01T13:03:24Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/Dhp3VnCuQb1/",
+     "publishedAt": "2027-01-01T13:03:24Z"
+    }
+   ],
+   "text": "Info lowongan kerja. Silakan dicoba guys.\nInformasi selengkapnya bisa dibaca di postingannya ya😉\n\nDan juga jangan lupa follow\n@infoloker_surabaya \n@infoloker_malangraya \n@infoloker_jakartaraya\nuntuk mendapatkan informasi tentang lowongan kerja.\n_______________________________\n#angkatankerja #lokersurabaya #lowongankerja #fulltime #parttime",
+   "posterText": "LOWONGAN ©\nSALES -\nv Komunikasi kuat, siap target & lapangan -\n= Surabaya & Jawa Timur",
+   "fromPoster": true,
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "instagram-Dhp3RbmB5vx",
+   "role": "Admin / Kasir",
+   "company": null,
+   "location": "Sidoarjo",
+   "workType": null,
+   "category": "Administration",
+   "qualifications": [],
+   "education": "D3",
+   "experience": "1+ tahun",
+   "salary": null,
+   "publishedAt": "2027-01-01T13:02:48Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/Dhp3RbmB5vx/",
+     "publishedAt": "2027-01-01T13:02:48Z"
+    }
+   ],
+   "text": "Info lowongan kerja. Silakan dicoba guys.\nInformasi selengkapnya bisa dibaca di postingannya ya😉\n\nDan juga jangan lupa follow\n@infoloker_surabaya \n@infoloker_malangraya \n@infoloker_jakartaraya\nuntuk mendapatkan informasi tentang lowongan kerja.\n_______________________________\n#angkatankerja #lokersurabaya #lowongankerja #fulltime #parttime",
+   "posterText": "“ADMIN AR KASIR “\nKualifikasi :\n« Pendidikan Min. D3 semua jurusan (diutamakan jurusan akuntansi)\n+ Pengalaman minimal 1 tahun pada bidang serupa\n+ Menguasai Microsoft Office terutama Microsoft Excel\n+ Pahamalur Account Receivable dan Kasir di distributor\n« Jujur, teliti, dan bertanggungjawab\nDeskripsi Pekerjaan :\n« Melakukan perhitungan, pengecekan, dan memastikan kesesuaian jumlah\nsetoran\n« Koordinasi dengan atasan ketika ada ketidaksesuaian / selisih\n+ Membuat laporan secara berkala kepada atasan\n« Mengelola pengeluaran maupun pemasukan transaksi kas dan keuangan\n« Tugas dan tanggungjawab lainnya yang berkaitan\n? PENEMPATAN SIDOARJO\ndh REKRUTMEN TIDAK DIPUNGUT BIAYA APAPUN !!",
+   "fromPoster": true,
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "instagram-Dhp3KJ5hJQm",
+   "role": "Driver",
+   "company": "PT. Prakarsa Energi Sejahtera",
+   "location": "Surabaya, Gresik",
+   "workType": null,
+   "category": "Operations",
+   "qualifications": [],
+   "education": "SMA/SMK",
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2027-01-01T13:01:46Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": "recruit@prakarsa-energi.com",
+   "sources": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/Dhp3KJ5hJQm/",
+     "publishedAt": "2027-01-01T13:01:46Z"
+    }
+   ],
+   "text": "Info lowongan kerja. Silakan dicoba guys.\nInformasi selengkapnya bisa dibaca di postingannya ya😉\n\nDan juga jangan lupa follow\n@infoloker_surabaya \n@infoloker_malangraya \n@infoloker_jakartaraya\nuntuk mendapatkan informasi tentang lowongan kerja.\n_______________________________\n#angkatankerja #lokersurabaya #lowongankerja #fulltime #parttime",
+   "posterText": "LOWONGAN KERJA JB vo\nil SEs\nDUMPT AE\nD U 1 Sama \"ry \"1 4.\nPT. Prakarsa Energi Sejahtera membuka kesempatan a ap\nbergabung bagi tenaga kerja yang berpengalaman, sis\nbertanggung jawab, dan memiliki kemampuan Spat adel\nmengoperasikan Dump Truck untuk mendukung\nkegiatan operasional perusahaan. Be abunglah y\n9 Kualifikasi : ho kami!\n© Pendidikan minimal SMA/SMK sederajat. bersama —— v\n© Memiliki SIM B1 yang masih aktif. ad\n© Memiliki pengalaman sebagai Driver Dump Truck. _-\n© Terbiasa mengoperasikan Dump Truck di area kerja berat,\nseperti pertambangan, proyek konstruksi, maupun\nTempat Pembuangan Akhir (TPA) Sampah.\n© Memahami dasar-dasar keselamatan berkendara dan -\nmampu mengoperasikan kendaraan dengan aman.\n© Memiliki kondisi fisik yang sehat dan siap bekerja di lingkungan kerja lapangan. -\n@ Diutamakan berdomisili di Surabaya, Gresik, dan sekitarnya.\n© Jujur, disiplin, bertanggung jawab, d",
+   "fromPoster": true,
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4440903431",
+   "role": "2026 Meratus Star Program - International (Batch 2)",
+   "company": "Meratus Group",
+   "location": "Surabaya dan sekitarnya",
+   "workType": "Full-time",
+   "category": "Internship",
+   "qualifications": [
+    "Fresh graduate or max 1–2 years of working experience.",
+    "Bachelors/master's degree in Business, Naval Engineering, Mechanical Engineering, Electrical Engineering, Supply Chain, Maritime from well-known university in China, Singapore, Hongkong and Malaysia.",
+    "Strong communication skills in English & Mandarin.",
+    "Comfortable working with numbers and structured thinking.",
+    "Willing to be placed/rotate across locations in Indonesia & Oversea Branches (as required by business needs).",
+    "You'll Thrive If You Are",
+    "Action-oriented, resilient, and comfortable with ambiguityStrong in problem-solving and eager to improve how things workPeople-smart: able to collaborate with both frontline and leadershipHungry to learn and grow in a high-accountability environment"
+   ],
+   "education": "S1",
+   "experience": "1–2 tahun",
+   "salary": null,
+   "publishedAt": "2027-01-01T13:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4440903431/",
+     "publishedAt": "2027-01-01T13:00:00Z"
+    }
+   ],
+   "text": "About the job 2026 Meratus Star Program - International (Batch 2)\n\nWhy Join Meratus Group?\n\nMeratus Group is building the future of Indonesias maritime logistics—connecting islands, enabling trade, and powering supply chains at scale. The Meratus Star Program (MSP) International is designed for high-potential young talent who want accelerated growth through real business challenges, cross-functional exposure, and hands-on leadership development.\n\nThis is not a shadowing program—you will take ownership of projects that improve operations, customer experience, and profitability in a fast-moving, impact-driven environment.\n\nWhat You Will Do (Your Mission)\n\nYou will rotate through key functions to understand end-to-end shipping and logistics operations while delivering measurable business outcomes.\n\nRotations May Include\n\nShipping Operations & Vessel Network: scheduling support, network efficiency, service reliability initiativesLogistics & Warehousing: process improvement, productivity, inventory flow, hub performanceCommercial / Key Account Management: customer solutions, pricing insights, retention and growth plansSupply Chain Solutions / Project Logistics: solution design, SOP development, implementation supportFinance & Business Performance: cost-to-serve analysis, P&L drivers, operational KPIsDigital & Process Excellence: data-driven improvements, automation opportunities, dashboarding, SOP redesign\n\nResponsibilities\n\nLead improvement projects (cost, time, service quality) ",
+   "closed": false,
+   "checkedAt": "2027-01-01T23:48:41.706Z",
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2027-01-01"
+  },
+  {
+   "id": "linkedin-4456504381",
+   "role": "Account Executive, Enterprise | ASEAN",
+   "company": "Deel",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2027-01-01T13:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4456504381/",
+     "publishedAt": "2027-01-01T13:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4457488844",
+   "role": "MLRO, Indonesia",
+   "company": "OKX",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2027-01-01T13:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4457488844/",
+     "publishedAt": "2027-01-01T13:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4503477659",
+   "role": "Business Development Manager - Kalimantan",
+   "company": "Hach",
+   "location": "Kecamatan Jelai Hulu, West Kalimantan",
+   "workType": null,
+   "category": "Business Development",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2027-01-01T12:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4503477659/",
+     "publishedAt": "2027-01-01T12:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4466839643",
+   "role": "Territory Sales Executive - Jatim",
+   "company": "The HEINEKEN Company",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Full-time",
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": "S1",
+   "experience": "2+ tahun",
+   "salary": null,
+   "publishedAt": "2027-01-01T11:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4466839643/",
+     "publishedAt": "2027-01-01T11:00:00Z"
+    }
+   ],
+   "text": "Location: East Java || Function/Department: Sales\n\nAbout Multi Bintang Indonesia\n\nMulti Bintang Indonesia is the pioneer of beer industry with a proud history of more than 90 years in Indonesia. As part of The HEINEKEN Company, we brew and market some of the most iconic beer brands. Our portfolio includes BINTANG, Indonesia’s most loved and iconic beer, Heineken®, the world’s leading international premium beer brand, as well as other favorites such as BINTANG Crystal, BINTANG Anggur Merah, BINTANG Arak Jeruk & Madu, Kawan Senja, and BINTANG 0.0.\n\nDriven by our purpose “Brewing the Joy of True Togetherness to Inspire a Better World,” we combine iconic brands, innovation, and a passion for consumers to create meaningful experiences across Indonesia.\n\nAt Multi Bintang Indonesia, we offer a dynamic environment where you can grow your career, collaborate with passionate teams, and contribute to a business that continues to shape the beverage industry. Join us and let’s do something that matters!\n\nAbout The Job\n\nWe are looking for a Territory Sales Executive to manage sales operations in Surabaya and surrounding areas. This role focuses on driving execution across traditional and general trade channels, ensuring strong distributor collaboration and effective in‑store activation. You will oversee trade programs, negotiate with outlets, maintain product availability, and navigate local market dynamics in a highly competitive environment.\n\nJob Purpose & Impact\n\nAs a Territory Sales Ex",
+   "closed": false,
+   "checkedAt": "2027-01-01T23:48:41.706Z",
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2027-01-01"
+  },
+  {
+   "id": "linkedin-4484403453",
+   "role": "Senior Account Executive - Adtech",
+   "company": "RZR",
+   "location": "Jakarta",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2027-01-01T11:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4484403453/",
+     "publishedAt": "2027-01-01T11:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4497287466",
+   "role": "Sales Specialist",
+   "company": "ABB",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Full-time",
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": "S1",
+   "experience": "2+ tahun",
+   "salary": null,
+   "publishedAt": "2027-01-01T10:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4497287466/",
+     "publishedAt": "2027-01-01T10:00:00Z"
+    }
+   ],
+   "text": "At ABB, we help industries run leaner and cleaner—and every person here makes that happen. You’ll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the world.\n\nThis position reports to:\n\nSales Manager\n\n__\n\nYour Role And Responsibilities\n\nIn this role, you will have the opportunity to be responsible for the sales of Motion - IEC Low Voltage Motors within a designated market/division, in line with the division strategy. Each day, you will achieve both qualitative and quantitative sales targets to ensure sustainable order growth, revenues, profitability, market share, and customer satisfaction. You will also showcase your expertise by identifying and developing new sales opportunities.\n\nThis role is contributing to the Motion - IEC Low Voltage Motors Business based at Surabaya or Jakarta , Indonesia.\n\nYou will be mainly accountable for:\n\nSell products, systems, and services while meeting volume, mix, and profitability targets; build strong customer relationships to understand needs and provide solutions.\nPrepare and review sales plans, track progress, and take corrective actions when targets are at risk.\nUse effective sales techniques, promote ABB’s offerings, and drive marketing activities to identify and develop new market opportunities.\nHandle sales administration, support cash collection/project management, and prepare accurate technical and financial offers with the bid/proposal team.\n\nQualifications For The ",
+   "closed": false,
+   "checkedAt": "2027-01-01T23:48:41.706Z",
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2027-01-01"
+  },
+  {
+   "id": "linkedin-4492134744",
+   "role": "Senior Associate, Customer Service",
+   "company": "Pearson",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Customer Relations",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2027-01-01T10:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492134744/",
+     "publishedAt": "2027-01-01T10:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4380287409",
+   "role": "Service HVAC Technician, Batam",
+   "company": "Johnson Controls",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Full-time",
+   "category": "Other",
+   "qualifications": [
+    "High school diploma or suitable equivalent.3+ year commercial HVAC experience.",
+    "Understanding of advanced principles of air conditioning, refrigeration, and heatingValid driver’s license and good driving record.",
+    "Proficient electrical and mechanical diagnostic skills.",
+    "Excellent written, verbal and interpersonal skills.",
+    "Proficient in reading schematics and work plans.",
+    "Ability to work after hours, over weekends and on public holidays with short or no notice."
+   ],
+   "education": "Diploma",
+   "experience": "3+ tahun",
+   "salary": null,
+   "publishedAt": "2027-01-01T09:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4380287409/",
+     "publishedAt": "2027-01-01T09:00:00Z"
+    }
+   ],
+   "text": "Job Description\n\nWho we are:\n\nJohnson Controls Indonesia Has Been Recognized As a Great Place To Work®! This Achievement Reflects Our Commitment To Fostering a Positive, Inclusive, And Dynamic Work Environment Where Every Team Member Can Thrive. Find Out More Here\n\nhttps://greatplacetowork.co.id/companies/pt-johnson-controls-indonesia/\n\nWhat You Will Do\n\nPerforms basic preventative maintenance, repair, installation, commissioning, general servicing activities and performing.\nConducts routine communications with customers, address and meet customer’s needs, service team and subcontractors as needed to ensure customer satisfaction.\nInspect clients current HVAC systems for effectiveness and safety.\nAble to perform and deal with Water Cooled Chillers and Air Cooled Chillers, is a machine that removes heat from a liquid via a vapor-compression.\nProvide our customers with the highest level of service to solve building inefficiencies and resolve service related items. As a trusted advisor to our customers you will provide solutions and outcomes at the time of service\n\nService Technician Duties & Responsibilities (How you will do it):\n\nTravel to customers residency in a timely and professional manner.\nTo perform installation, testing and commissioning, contract maintenance service, breakdown troubleshooting and repair of air conditioning equipment in accordance with Installation Operation and Maintenance Manuals, Service Manuals, Work Instructions, good trade practices.\nDiagnosing HV",
+   "closed": false,
+   "checkedAt": "2027-01-01T23:48:41.706Z",
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2027-01-01"
+  },
+  {
+   "id": "linkedin-4469434004",
+   "role": "Behavioral Therapist",
+   "company": "Blubridge Center",
+   "location": "Surabaya, Jawa Timur",
+   "workType": "Full-time",
+   "category": "Other",
+   "qualifications": [
+    "Bachelor’s degree (S1) in psychology, education, or a related field.",
+    "Preferably, 6 months of experience working with children, especially those with special needs.",
+    "Energetic, compassionate, and dedicated to making a difference in the lives of children and families.",
+    "Proficient in both English and Bahasa Indonesia",
+    "What We Offer",
+    "A vibrant and supportive team environment.",
+    "Continuous professional development opportunities.⁠The chance to be part of a pioneering initiative in child development and therapy in Indonesia.",
+    "If you are ready to make a meaningful impact and grow your career with us, apply today and be part of the Blubridge Center team!"
+   ],
+   "education": "S1",
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2027-01-01T06:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4469434004/",
+     "publishedAt": "2027-01-01T06:00:00Z"
+    }
+   ],
+   "text": "Are you a psychology or education graduate with a deep passion for working with children, especially those with special needs? If so, Blubridge Center wants you!\n\nPosition: Behavior Therapist\n\nAbout Us:\n\nBlubridge Center is dedicated to creating a nurturing and empowering environment for children with developmental disabilities. We provide Applied Behavior Analysis (ABA) / Verbal Behavior Therapy; which have been widely researched and proven scientifically to be effective in helping children reach their full potential. Our mission is to help these children thrive and effectively participate in the community. We’re excited to expand across Indonesia through new clinics and consulting support.\n\nWhy Blubridge Center?\n\n⁠Evidence-based approach: We are at the forefront of integrating ABA practices to support children, upholding science with compassion.\nGrowth Opportunities: As we expand, you'll have the chance to grow with us and make a significant impact in new communities.\nComprehensive Training: We offer paid intensive training for all new hires to ensure you have the tools and knowledge to succeed.\n\nResponsibilities:\n\n⁠Maintain a caseload of 25–30 client hours per week.\nCollect, organize, and update client data to ensure accurate and reliable records.\nCollaborate with fellow therapists to provide cohesive and high-quality therapy services.\nBuild and maintain effective communication with supervisors and parents.\nPrepare progress reports and communicate children’s development to",
+   "closed": false,
+   "checkedAt": "2027-01-01T23:48:41.706Z",
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Aktif",
+   "statusNote": "Sumber masih membuka lamaran saat dicek 2027-01-01"
+  },
+  {
+   "id": "instagram-Dhohn16yfKj",
+   "role": "Cook",
+   "company": null,
+   "location": "Surabaya",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": "SMA/SMK",
+   "experience": "5+ tahun",
+   "salary": null,
+   "publishedAt": "2027-01-01T00:34:11Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/Dhohn16yfKj/",
+     "publishedAt": "2027-01-01T00:34:11Z"
+    }
+   ],
+   "text": "LOWONGAN KERJA SURABAYA\n•\nBagi kalian yang sudah memenuhi kualifikasi silakan bisa langsung apply aja ke cp tertera atau ke lokasi yang tercantum di poster ya guys, good luck 🤗\n. \nPastikan tidak ada pemungutan dalam proses rekrutmen ya guys! 🥰\n- \n#lokersurabaya #surabaya  #infosurabaya #loker #infolokersurabaya",
+   "posterText": "Yer.\nEy asa\nikmat [i\nDIBUTUHKAN\nSEGERA\nCOOK\n» Laki-laki atau perempuan\n» Minimal Pendidikan SMA/SMK\n» Usia Minimal 30 Tahun\n¢ Pengalaman Minimal 5 Tahun Di Bidang Service F&B\n- Mampu Berkomunikasi Lancar\n» Dapat Bekerja Sama Dengan Tim\n-« Mampu mengikuti SOP\n» Diutamakan Berpengalaman Di Restoran Chinese Food\nKhusus Luar Kota Kami Sediakan Mess\nTersedia Catering khusus Karyawan\nKirimkan lamaran ke :\nAtau Kirim CV ke Alamat : © )\nGubeng Kertajaya VI B NO 43 Surabaya",
+   "fromPoster": true,
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
   {
    "id": "linkedin-4507828956",
    "role": "Part Time Pengajar PKN Gresik",
@@ -784,6 +1390,151 @@
    "closed": null,
    "checkedAt": null,
    "foundAt": "2026-12-31T23:49:38.418Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506597083",
+   "role": "Relationship Manager Business",
+   "company": "Permata Bank",
+   "location": "Gresik, Jawa Timur",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506597083/",
+     "publishedAt": "2026-12-31T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506581848",
+   "role": "Relationship Manager Priority",
+   "company": "Permata Bank",
+   "location": "Surabaya, Jawa Timur",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506581848/",
+     "publishedAt": "2026-12-31T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4498386005",
+   "role": "National Sales Manager, Gourmet, Indonesia",
+   "company": "Barry Callebaut Group",
+   "location": "Gresik, Jawa Timur",
+   "workType": null,
+   "category": "Sales & Retail",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4498386005/",
+     "publishedAt": "2026-12-31T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506725030",
+   "role": "Brand Marketing Assistant Manager",
+   "company": "Fabrica Indonesia",
+   "location": "Surabaya, Jawa Timur",
+   "workType": null,
+   "category": "Digital Marketing",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506725030/",
+     "publishedAt": "2026-12-31T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "linkedin-4506759239",
+   "role": "Rental Manager",
+   "company": "CS Outsource",
+   "location": "Indonesia",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-31T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4506759239/",
+     "publishedAt": "2026-12-31T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
    "status": "Belum Terverifikasi",
    "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
   },
@@ -4549,6 +5300,35 @@
    "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
   },
   {
+   "id": "linkedin-4489599789",
+   "role": "Field Service Engineer",
+   "company": "GE Vernova",
+   "location": "South Sulawesi",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-26T00:00:00Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4489599789/",
+     "publishedAt": "2026-12-26T00:00:00Z"
+    }
+   ],
+   "text": "",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
    "id": "linkedin-4505237559",
    "role": "Sales And Marketing Specialist",
    "company": "Life at Valbury Online Division",
@@ -6881,6 +7661,35 @@
    "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
   },
   {
+   "id": "threads-DhIZSudH1Xx",
+   "role": "Host Live",
+   "company": null,
+   "location": "Surabaya",
+   "workType": null,
+   "category": "Content & Social Media",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-19T13:05:38Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "Threads",
+     "url": "https://www.threads.com/@zerlina_sahara/post/DhIZSudH1Xx",
+     "publishedAt": "2026-12-19T13:05:38Z"
+    }
+   ],
+   "text": "INFO LOKER HOST LIVE SURABAYA ‼️\nAku lagi cari pengganti untuk posisi aku sebagai host live selama 4 bulan aja guys, yang mau berkomitmen 🥺\nDi bagian fashion & berhijab, live nya berdiri ya.\nLive nya 4-5 jam aja sekuat kalian, bisa di selangi break/end live dulu. \nMinat langsung kirim CV, portofolio pengalaman host live/demo produk ya🙏🏻\n📍Lokasi Rungkut, Medokan ayu\n💸25k/jam",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
    "id": "facebook-1079512758489410",
    "role": "SPG/B REGULER – HADINATA BATIK",
    "company": "PT PAKIS JAYA GARMINDO",
@@ -6984,6 +7793,35 @@
    "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
   },
   {
+   "id": "threads-Dg_7mALD464",
+   "role": "Host Live",
+   "company": null,
+   "location": "Surabaya",
+   "workType": "Part-time",
+   "category": "Content & Social Media",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-16T06:12:12Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "Threads",
+     "url": "https://www.threads.com/@nisyazumaroh/post/Dg_7mALD464",
+     "publishedAt": "2026-12-16T06:12:12Z"
+    }
+   ],
+   "text": "need loker part time host live area surabaya🫠",
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
    "id": "threads-Dg_1kxtEeSU",
    "role": "DAILY WORKER – CUSTOMER DATABASE",
    "company": null,
@@ -7069,6 +7907,36 @@
    "closed": null,
    "checkedAt": null,
    "foundAt": "2026-12-30T23:50:22.320Z",
+   "status": "Belum Terverifikasi",
+   "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
+  },
+  {
+   "id": "threads-Dg81-YlgA-D",
+   "role": "Guru",
+   "company": null,
+   "location": "Surabaya",
+   "workType": null,
+   "category": "Other",
+   "qualifications": [],
+   "education": null,
+   "experience": null,
+   "salary": null,
+   "publishedAt": "2026-12-15T01:25:23Z",
+   "deadline": null,
+   "applyUrl": null,
+   "applyEmail": null,
+   "sources": [
+    {
+     "platform": "Threads",
+     "url": "https://www.threads.com/@nimasbungaa/post/Dg81-YlgA-D",
+     "publishedAt": "2026-12-15T01:25:23Z"
+    }
+   ],
+   "text": "INFO LOKER GURU TK SURABAYA!!!\n\nFRESH GRADUATE / NON FRESH GRADUATE \nBERPENGALAMAN / TDK BERPENGALAMAN\nS1 PG PAUD / PSIKOLOGI / BIMBINGAN KONSELING\n\nLets Join Us😍",
+   "hasImage": true,
+   "closed": null,
+   "checkedAt": null,
+   "foundAt": "2027-01-01T23:48:41.706Z",
    "status": "Belum Terverifikasi",
    "statusNote": "Belum dipastikan masih dibuka. Cek sumber aslinya."
   },
